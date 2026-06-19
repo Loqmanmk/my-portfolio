@@ -12,8 +12,8 @@
   "splashTags": ["Full Stack", "AI", "Morocco"],
   "loading": "Loading",
   "fullStackDev": "Full Stack Dev",
-  "heroSub": "Computer Engineering · EHEI Oujda · 4th Year",
-  "heroBio": "I’m a 4th-year Computer Engineering student passionate about building real-world software. I focus on full-stack development, AI systems, and scalable architectures, and I’ve gained hands-on experience through internships and academic projects where I turn ideas into working applications.",
+  "heroSub": "Computer Engineering · EHEI Oujda · Final Year",
+  "heroBio": "I’m a final-year Computer Engineering student passionate about building real-world software. I focus on full-stack development, AI systems, and scalable architectures, and I’ve gained hands-on experience through internships and academic projects where I turn ideas into working applications.",
   "location": "Oujda, Morocco",
   "available": "Available for internships",
   "getInTouch": "Get in Touch",
@@ -122,7 +122,7 @@
     { "num": "07", "cat": "Web App", "name": "Service Booking System", "desc": "Booking platform with intelligent time slot management, conflict detection, and calendar sync for service providers.", "tags": [{ "l": "Symfony", "c": "c" }, { "l": "MySQL", "c": "c" }, { "l": "AngularJS", "c": "f" }] }
   ],
   "educationList": [
-    { "icon": "🎓", "degree": "Computer Engineering", "school": "EHEI, Oujda", "period": "2024 — 2027", "note": "4th year · Engineering cycle" },
+    { "icon": "🎓", "degree": "Computer Engineering", "school": "EHEI, Oujda", "period": "2024 — 2027", "note": "Final Year · Engineering cycle" },
     { "icon": "💻", "degree": "Specialized Technician — Web Full Stack", "school": "OFPPT OFSHORING, Oujda", "period": "2022 — 2024", "note": "Front-end & Back-end · Diploma" },
     { "icon": "📚", "degree": "Baccalaureate — Physical Sciences", "school": "Isly, Oujda", "period": "2021 — 2022", "note": "" }
   ],

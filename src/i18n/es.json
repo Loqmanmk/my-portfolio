@@ -4,8 +4,8 @@
   "splashTags": ["Full Stack", "IA", "Marruecos"],
   "loading": "Cargando",
   "fullStackDev": "Desarrollador Full Stack",
-  "heroSub": "Ingeniería informática · EHEI Oujda · 4.º año",
-  "heroBio": "Soy estudiante de 4.º año de Ingeniería Informática y me apasiona crear software útil en el mundo real. Me enfoco en desarrollo full-stack, sistemas de IA y arquitecturas escalables, con experiencia práctica en prácticas y proyectos académicos.",
+  "heroSub": "Ingeniería informática · EHEI Oujda · Último año",
+  "heroBio": "Soy estudiante de último año de Ingeniería Informática y me apasiona crear software útil en el mundo real. Me enfoco en desarrollo full-stack, sistemas de IA y arquitecturas escalables, con experiencia práctica en prácticas y proyectos académicos.",
   "location": "Oujda, Marruecos",
   "available": "Disponible para prácticas",
   "getInTouch": "Contactar",
@@ -98,7 +98,7 @@
     { "num": "07", "cat": "App web", "name": "Sistema de reservas", "desc": "Plataforma de reservas con gestión inteligente de horarios, detección de conflictos y sincronización de calendario.", "tags": [{ "l": "Symfony", "c": "c" }, { "l": "MySQL", "c": "c" }, { "l": "AngularJS", "c": "f" }] }
   ],
   "educationList": [
-    { "icon": "🎓", "degree": "Ingeniería informática", "school": "EHEI, Oujda", "period": "2024 — 2027", "note": "4.º año · Ciclo de ingeniería" },
+    { "icon": "🎓", "degree": "Ingeniería informática", "school": "EHEI, Oujda", "period": "2024 — 2027", "note": "Último año · Ciclo de ingeniería" },
     { "icon": "💻", "degree": "Técnico especializado — Web Full Stack", "school": "OFPPT OFSHORING, Oujda", "period": "2022 — 2024", "note": "Front-end y Back-end · Diploma" },
     { "icon": "📚", "degree": "Bachillerato — Ciencias físicas", "school": "Isly, Oujda", "period": "2021 — 2022", "note": "" }
   ],

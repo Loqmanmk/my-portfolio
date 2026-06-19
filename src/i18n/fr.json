@@ -4,8 +4,8 @@
   "splashTags": ["Full Stack", "IA", "Maroc"],
   "loading": "Chargement",
   "fullStackDev": "Développeur Full Stack",
-  "heroSub": "Génie informatique · EHEI Oujda · 4e année",
-  "heroBio": "Je suis étudiant en 4e année de génie informatique, passionné par la création de logiciels concrets. Je travaille sur le développement full-stack, les systèmes d’IA et les architectures évolutives, avec une expérience pratique acquise en stages et projets académiques.",
+  "heroSub": "Génie informatique · EHEI Oujda · Dernière année",
+  "heroBio": "Je suis étudiant en dernière année de génie informatique, passionné par la création de logiciels concrets. Je travaille sur le développement full-stack, les systèmes d’IA et les architectures évolutives, avec une expérience pratique acquise en stages et projets académiques.",
   "location": "Oujda, Maroc",
   "available": "Disponible pour des stages",
   "getInTouch": "Me contacter",
@@ -98,7 +98,7 @@
     { "num": "07", "cat": "Application web", "name": "Système de réservation", "desc": "Plateforme de réservation avec gestion intelligente des créneaux, détection des conflits et synchronisation calendrier.", "tags": [{ "l": "Symfony", "c": "c" }, { "l": "MySQL", "c": "c" }, { "l": "AngularJS", "c": "f" }] }
   ],
   "educationList": [
-    { "icon": "🎓", "degree": "Génie informatique", "school": "EHEI, Oujda", "period": "2024 — 2027", "note": "4e année · Cycle ingénieur" },
+    { "icon": "🎓", "degree": "Génie informatique", "school": "EHEI, Oujda", "period": "2024 — 2027", "note": "Dernière année · Cycle ingénieur" },
     { "icon": "💻", "degree": "Technicien spécialisé — Web Full Stack", "school": "OFPPT OFSHORING, Oujda", "period": "2022 — 2024", "note": "Front-end & Back-end · Diplôme" },
     { "icon": "📚", "degree": "Baccalauréat — Sciences physiques", "school": "Isly, Oujda", "period": "2021 — 2022", "note": "" }
   ],

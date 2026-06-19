@@ -4,8 +4,8 @@
   "splashTags": ["Full Stack", "KI", "Marokko"],
   "loading": "Lädt",
   "fullStackDev": "Full-Stack-Entwickler",
-  "heroSub": "Computer Engineering · EHEI Oujda · 4. Jahr",
-  "heroBio": "Ich bin Student im 4. Jahr Computer Engineering und entwickle gern Software mit echtem Nutzen. Mein Fokus liegt auf Full-Stack-Entwicklung, KI-Systemen und skalierbaren Architekturen, mit praktischer Erfahrung aus Praktika und akademischen Projekten.",
+  "heroSub": "Computer Engineering · EHEI Oujda · Letztes Studienjahr",
+  "heroBio": "Ich bin Student im letzten Studienjahr Computer Engineering und entwickle gern Software mit echtem Nutzen. Mein Fokus liegt auf Full-Stack-Entwicklung, KI-Systemen und skalierbaren Architekturen, mit praktischer Erfahrung aus Praktika und akademischen Projekten.",
   "location": "Oujda, Marokko",
   "available": "Offen für Praktika",
   "getInTouch": "Kontakt aufnehmen",
@@ -98,7 +98,7 @@
     { "num": "07", "cat": "Web-App", "name": "Buchungssystem", "desc": "Buchungsplattform mit intelligenter Zeitfensterverwaltung, Konflikterkennung und Kalendersync.", "tags": [{ "l": "Symfony", "c": "c" }, { "l": "MySQL", "c": "c" }, { "l": "AngularJS", "c": "f" }] }
   ],
   "educationList": [
-    { "icon": "🎓", "degree": "Computer Engineering", "school": "EHEI, Oujda", "period": "2024 — 2027", "note": "4. Jahr · Ingenieurzyklus" },
+    { "icon": "🎓", "degree": "Computer Engineering", "school": "EHEI, Oujda", "period": "2024 — 2027", "note": "Letztes Studienjahr · Ingenieurzyklus" },
     { "icon": "💻", "degree": "Spezialisierter Techniker — Web Full Stack", "school": "OFPPT OFSHORING, Oujda", "period": "2022 — 2024", "note": "Front-end & Back-end · Diplom" },
     { "icon": "📚", "degree": "Baccalauréat — Physikalische Wissenschaften", "school": "Isly, Oujda", "period": "2021 — 2022", "note": "" }
   ],
