@@ -1,135 +1,356 @@
 {
+  "meta": {
+    "title": "Loqman Makouri — AI Engineering Student",
+    "description": "Portfolio of Loqman Makouri, AI engineering student looking for a 4–6 month end-of-studies internship (PFE) starting February 2027."
+  },
   "nav": {
     "about": "About",
-    "skills": "Skills",
     "experience": "Experience",
     "projects": "Projects",
+    "skills": "Skills",
     "education": "Education",
+    "achievements": "Achievements",
     "community": "Community",
-    "contact": "Contact"
+    "contact": "Contact",
+    "language": "Change language",
+    "toggleTheme": "Toggle light / dark theme",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "skipToContent": "Skip to content",
+    "home": "Back to the top",
+    "primary": "Main navigation"
   },
-  "splashRole": "Software Engineer · Portfolio",
-  "splashTags": ["Full Stack", "AI", "Morocco"],
-  "loading": "Loading",
-  "fullStackDev": "Full Stack Dev",
-  "heroSub": "Computer Engineering · EHEI Oujda · Final Year",
-  "heroBio": "I’m a final-year Computer Engineering student passionate about building real-world software. I focus on full-stack development, AI systems, and scalable architectures, and I’ve gained hands-on experience through internships and academic projects where I turn ideas into working applications.",
-  "location": "Oujda, Morocco",
-  "available": "Available for internships",
-  "getInTouch": "Get in Touch",
-  "businessInquiry": "Business Inquiry",
-  "scroll": "scroll",
-  "whatIBuild": "What I build",
-  "technicalSkills": "Technical Skills",
-  "professionalJourney": "Professional journey",
-  "workExperience": "Work Experience",
-  "thingsIBuilt": "Things I've built",
-  "featuredProjects": "Featured Projects",
-  "projectsSub": "A selection of projects spanning healthcare, gov-tech, AI, mobile and web platforms.",
-  "academicBackground": "Academic background",
-  "education": "Education &",
-  "languages": "Languages",
-  "degrees": "Degrees",
-  "languagesSpoken": "Languages spoken",
-  "visitorSpace": "Visitor space",
-  "communityWall": "Community Wall",
-  "communitySub": "If you made it this far, thanks for visiting. Feel free to leave a message. I read every single one.",
-  "enjoyedPortfolio": "Enjoyed this portfolio?",
-  "showLove": "Show some love with a like. It really means a lot.",
-  "likes": "likes",
-  "leaveMessage": "Leave a message",
-  "yourName": "Your name",
-  "yourMessage": "Your message…",
-  "pickEmoji": "Pick an emoji reaction",
-  "postMessage": "Post message →",
-  "posting": "Posting…",
-  "posted": "✓ Posted!",
-  "messages": "Messages",
-  "beFirst": "Be the first to leave a message!",
-  "workWithMe": "Work with me",
-  "businessContact": "Business Contact",
-  "contactSub": "Got a project, a job offer, or want to talk tech? Send me a message. I usually reply within a day.",
-  "fullName": "Full name",
-  "company": "Company",
-  "emailAddress": "Email address",
-  "subject": "Subject",
-  "message": "Message",
-  "messagePlaceholder": "Tell me about your project, opportunity, or question…",
-  "selectTopic": "Select a topic…",
-  "sendMessage": "Send Message →",
-  "sending": "Sending…",
-  "confirmation": "✨ You'll receive a personalized confirmation instantly",
-  "jobOpp": "Job Opportunity",
-  "internship": "Internship Offer",
-  "collaboration": "Project Collaboration",
-  "freelance": "Freelance Work",
-  "general": "General Inquiry",
-  "socialProfiles": "Social profiles",
-  "openTo": "Open to opportunities",
-  "readMore": "Read more",
-  "collapse": "Collapse",
-  "builtWith": "Built with",
-  "filterAll": "All",
-  "messageReceived": "Message received!",
-  "confirmationMsg": "Here is your confirmation. Loqman will reply within 24-48h:",
-  "sendAnother": "Send another message",
-  "errorMsg": "Something went wrong. Please email directly at",
-  "fromCompany": "from",
-  "autoReply": "Dear {{name}},\n\nThank you{{company}} for reaching out through my portfolio! I've received your message regarding \"{{subject}}\" and truly appreciate you taking the time to write.\n\nI'll review your message carefully and get back to you as soon as possible, usually within 24 to 48 hours.\n\nBest regards,\nLoqman Makouri\n📧 loqmanmakouri66@gmail.com",
-  "emailLabel": "Email",
-  "phoneLabel": "Phone",
-  "locationLabel": "Location",
-  "waitCooldown": "Wait {{seconds}}s before sending again",
-  "messageSent": "Message sent successfully!",
-  "sendAgainIn": "You can send another message in {{seconds}} seconds",
-  "skillsList": [
-    { "icon": "🌐", "title": "Frontend", "color": "v", "tags": ["React.js", "AngularJS", "TypeScript", "JavaScript", "HTML5", "CSS3"] },
-    { "icon": "⚙️", "title": "Backend", "color": "c", "tags": ["Laravel", "Symfony", "ASP.NET Core", "JEE", "PHP OOP", "Python"] },
-    { "icon": "🗄️", "title": "Databases", "color": "f", "tags": ["MySQL", "PostgreSQL", "Oracle", "MongoDB", "NoSQL"] },
-    { "icon": "☁️", "title": "DevOps & Cloud", "color": "a", "tags": ["Docker", "AWS", "Git", "GitLab", "Linux", "CI/CD"] },
-    { "icon": "🤖", "title": "AI & Data", "color": "g", "tags": ["Python AI", "Jupyter", "Anaconda", "Statistics", "Linear Opt."] },
-    { "icon": "🔧", "title": "Systems", "color": "v", "tags": ["C", "C++ OOP", "Java OOP", "TCP/UDP", "Sockets", "EVE-NG"] },
-    { "icon": "📋", "title": "Methods", "color": "c", "tags": ["Scrum", "Jira", "UML", "Merise", "Agile"] },
-    { "icon": "📱", "title": "Mobile & API", "color": "f", "tags": ["Cordova", "REST API", "Web-to-Mobile", "Full Stack"] }
-  ],
-  "experienceList": [
-    {
-      "icon": "🏥",
-      "title": "IT Systems Internship",
-      "org": "CHU Mohammed VI d'Oujda",
-      "period": "Jul 2025 — Sep 2025",
-      "type": "Internship",
-      "desc": "Designed and developed an intelligent doctor-patient follow-up platform for one of the largest university hospitals in eastern Morocco. Architected the data model, built the REST API, and delivered a full web interface for clinical staff.",
-      "tags": [{ "l": "Laravel", "c": "c" }, { "l": "MySQL", "c": "c" }, { "l": "REST API", "c": "a" }, { "l": "Healthcare", "c": "g" }]
-    },
-    {
-      "icon": "🏛️",
-      "title": "Digital Development Internship",
-      "org": "Direction Régionale de la Santé — Oujda",
-      "period": "Mar 2024 — Apr 2024",
-      "type": "Internship",
-      "desc": "Built and deployed a complete leave management system for the Regional Health Directorate. Delivered end-to-end from requirements gathering to production deployment, serving multiple departments across the region.",
-      "tags": [{ "l": "PHP OOP", "c": "v" }, { "l": "Oracle DB", "c": "f" }, { "l": "Bootstrap", "c": "v" }, { "l": "Gov Tech", "c": "g" }]
+  "common": {
+    "present": "Present",
+    "inProgress": "In progress",
+    "close": "Close",
+    "backToTop": "Back to top",
+    "email": "Email",
+    "phone": "Phone",
+    "location": "Location",
+    "github": "GitHub",
+    "linkedin": "LinkedIn"
+  },
+  "hero": {
+    "status": "Open to a PFE internship · from {{date}}",
+    "greeting": "Hi, I'm",
+    "role": "AI Engineering Student",
+    "headline": "5th-year Computer Engineering student specialising in Artificial Intelligence, looking for a 4–6 month end-of-studies internship (PFE) in AI or full-stack development starting {{date}}.",
+    "ctaContact": "Get in touch",
+    "ctaProjects": "View projects",
+    "location": "Morocco",
+    "photoAlt": "Portrait of Loqman Makouri",
+    "badge": "AI · Full-Stack · DevOps",
+    "scroll": "Scroll"
+  },
+  "stats": {
+    "internships": "Internships",
+    "projects": "Projects",
+    "technologies": "Technologies",
+    "languages": "Languages"
+  },
+  "about": {
+    "eyebrow": "About me",
+    "title": "Building intelligent, production-ready software",
+    "p1": "I'm a 5th-year engineering student in Computer Engineering (Artificial Intelligence track) at EHEIM Oujda. Through three internships I have built web and mobile applications used in real environments: a doctor–patient follow-up platform, a field app for industrial maintenance technicians and a leave-management system.",
+    "p2": "I combine full-stack development, machine learning and DevOps to take a project from idea to deployment — clean architecture, tests, CI/CD and containers included. I'm autonomous, rigorous and I enjoy working as part of a team.",
+    "traits": ["Autonomous", "Rigorous", "Team player"],
+    "pfe": {
+      "title": "End-of-studies internship (PFE)",
+      "duration": "Duration",
+      "durationValue": "4 to 6 months",
+      "start": "Start date",
+      "field": "Fields",
+      "fieldValue": "Artificial Intelligence · Full-Stack development",
+      "school": "School",
+      "schoolValue": "EHEIM Oujda — Engineering degree",
+      "cta": "Discuss an internship"
     }
-  ],
-  "projectList": [
-    { "num": "01", "cat": "AI", "name": "PathFinder — AI Career Guide", "desc": "AI system helping students navigate career choices with personalized recommendations based on academic profile and interests.", "tags": [{ "l": "Python", "c": "g" }, { "l": "AI/ML", "c": "g" }, { "l": "Full Stack", "c": "v" }] },
-    { "num": "02", "cat": "Web App", "name": "EHEICHATHUB", "desc": "University-wide real-time communication platform for the EHEI campus: messaging, notifications, and collaboration.", "tags": [{ "l": "React.js", "c": "v" }, { "l": "Laravel", "c": "c" }, { "l": "WebSockets", "c": "f" }] },
-    { "num": "03", "cat": "Healthcare", "name": "Doctor-Patient Platform", "desc": "Intelligent medical tracking system built at CHU Mohammed VI. Digitizes patient follow-up workflows and care coordination for clinical staff.", "tags": [{ "l": "Laravel", "c": "c" }, { "l": "MySQL", "c": "c" }, { "l": "REST API", "c": "a" }] },
-    { "num": "04", "cat": "Gov Tech", "name": "Leave Management System", "desc": "Full-stack HR system deployed for the Regional Health Directorate of Oujda, streamlining leave requests across departments.", "tags": [{ "l": "PHP OOP", "c": "v" }, { "l": "Oracle", "c": "f" }, { "l": "Bootstrap", "c": "v" }] },
-    { "num": "05", "cat": "Mobile", "name": "Weather App — Cordova", "desc": "Cross-platform weather application converted from web to mobile using Apache Cordova with real-time API integration.", "tags": [{ "l": "Cordova", "c": "a" }, { "l": "JavaScript", "c": "a" }, { "l": "OpenWeather", "c": "c" }] },
-    { "num": "06", "cat": "Networking", "name": "Network Simulation", "desc": "Full enterprise network environment simulated under EVE-NG on Linux: routing, VLANs, switching, and security hardening.", "tags": [{ "l": "EVE-NG", "c": "g" }, { "l": "Linux", "c": "g" }, { "l": "Cisco IOS", "c": "c" }] },
-    { "num": "07", "cat": "Web App", "name": "Service Booking System", "desc": "Booking platform with intelligent time slot management, conflict detection, and calendar sync for service providers.", "tags": [{ "l": "Symfony", "c": "c" }, { "l": "MySQL", "c": "c" }, { "l": "AngularJS", "c": "f" }] }
-  ],
-  "educationList": [
-    { "icon": "🎓", "degree": "Computer Engineering", "school": "EHEI, Oujda", "period": "2024 — 2027", "note": "Final Year · Engineering cycle" },
-    { "icon": "💻", "degree": "Specialized Technician — Web Full Stack", "school": "OFPPT OFSHORING, Oujda", "period": "2022 — 2024", "note": "Front-end & Back-end · Diploma" },
-    { "icon": "📚", "degree": "Baccalaureate — Physical Sciences", "school": "Isly, Oujda", "period": "2021 — 2022", "note": "" }
-  ],
-  "languageList": [
-    { "flag": "🇲🇦", "name": "Arabic", "level": "Native" },
-    { "flag": "🇫🇷", "name": "French", "level": "Fluent" },
-    { "flag": "🇬🇧", "name": "English", "level": "Fluent" },
-    { "flag": "🇩🇪", "name": "German", "level": "Intermediate" }
-  ]
+  },
+  "experience": {
+    "eyebrow": "Professional journey",
+    "title": "Internship experience",
+    "subtitle": "Three internships delivering web and mobile applications for industry and healthcare.",
+    "items": {
+      "atis": {
+        "role": "Mobile Developer Intern",
+        "company": "ATIS – Advanced Trade and Industries",
+        "location": "Casablanca",
+        "team": "Engineering team",
+        "duration": "6 weeks",
+        "points": [
+          "Independently built an Android app that lets industrial maintenance technicians document their on-site interventions (React Native, TypeScript).",
+          "Implemented photo, video and audio capture with upload to the server (Camera, Audio, FormData) and local storage (AsyncStorage).",
+          "Integrated the app with the team's server through a REST API (Express.js, MySQL) and ran functional tests together with the team."
+        ]
+      },
+      "chu": {
+        "role": "Engineering Intern",
+        "company": "Mohammed VI University Hospital (CHU)",
+        "location": "Oujda",
+        "team": "IT department",
+        "duration": "2 months",
+        "points": [
+          "Developed and deployed a doctor–patient follow-up web platform (Laravel 10, React 18, MySQL 8, JWT, REST API).",
+          "Designed a Model-View-Controller (MVC) architecture with real-time synchronisation and permission management.",
+          "Automated medical-record workflows and set up unit tests and continuous integration with GitHub Actions."
+        ]
+      },
+      "drs": {
+        "role": "Full-Stack Developer Intern",
+        "company": "Regional Health Directorate of the Oriental",
+        "location": "Oujda",
+        "team": "IT department",
+        "duration": "6 weeks",
+        "points": [
+          "Designed and built a leave-management system (Laravel 10 backend, Angular 15 frontend) with secure authentication, PDF export and automated email notifications.",
+          "Optimised SQL queries and added a Redis cache to speed up response times."
+        ]
+      }
+    }
+  },
+  "projects": {
+    "eyebrow": "Selected work",
+    "title": "Projects",
+    "subtitle": "Academic and internship projects across AI, full-stack and mobile development. Click a card for details.",
+    "filterLabel": "Filter projects by category",
+    "filters": {
+      "all": "All",
+      "ai": "AI / ML",
+      "fullstack": "Full-Stack",
+      "mobile": "Mobile",
+      "internship": "Internships"
+    },
+    "types": {
+      "academic": "Academic project",
+      "internship": "Internship project"
+    },
+    "viewDetails": "View details",
+    "highlights": "Key contributions",
+    "stack": "Tech stack",
+    "context": "Context",
+    "moreOnGithub": "More on GitHub",
+    "empty": "No project in this category yet.",
+    "items": {
+      "committed": {
+        "name": "Committed",
+        "tagline": "AI-assisted collaborative code review platform",
+        "context": "End-of-year project",
+        "summary": "A web platform that automates code review with AI: bug detection, optimisation suggestions and real-time reporting.",
+        "points": [
+          "Designed a microservices architecture (Spring Boot, Symfony, Flask) with a collaborative React 18 frontend.",
+          "Implemented an AI/ML bug-detection system in Python and real-time synchronisation with Redis and WebSockets.",
+          "Set up a CI/CD pipeline (Docker, Docker Compose, Nginx) with container orchestration."
+        ]
+      },
+      "pathfinder": {
+        "name": "PathFinder",
+        "tagline": "Intelligent academic guidance system powered by machine learning",
+        "context": "Machine learning project",
+        "summary": "Recommends study programmes and careers to students using a model trained on real data.",
+        "points": [
+          "Trained a machine learning model (Scikit-learn, Pandas) on real data to recommend study programmes and careers.",
+          "Built a REST API (FastAPI, Flask) that exposes the model to a responsive React 18 interface, containerised with Docker."
+        ]
+      },
+      "eheichathub": {
+        "name": "EHEICHATHUB",
+        "tagline": "University social network and communication platform",
+        "context": "Synthesis project",
+        "summary": "A communication platform for students and teachers: messaging, resource sharing and groups.",
+        "points": [
+          "Designed an object-oriented PHP 8 backend following the MVC pattern, with an ES6 JavaScript (AJAX) frontend.",
+          "Developed real-time messaging (WebSockets) with automated notifications."
+        ]
+      },
+      "fieldapp": {
+        "name": "Field Maintenance App",
+        "tagline": "Android app to document industrial maintenance interventions",
+        "context": "Internship at ATIS",
+        "summary": "A mobile app that lets technicians record their on-site interventions with photos, videos and audio, and send them to the company's server.",
+        "points": [
+          "Built the Android app on my own with React Native and TypeScript.",
+          "Added photo, video and audio capture with upload to the server and local storage with AsyncStorage.",
+          "Connected the app to the team's Express.js / MySQL REST API and tested it with the engineering team."
+        ]
+      },
+      "medtrack": {
+        "name": "Doctor–Patient Follow-up Platform",
+        "tagline": "Medical follow-up web platform for a university hospital",
+        "context": "Internship at CHU Mohammed VI",
+        "summary": "A web platform that digitises patient follow-up between doctors and patients, deployed for the hospital's IT department.",
+        "points": [
+          "Developed and deployed the platform with Laravel 10, React 18, MySQL 8 and JWT authentication.",
+          "Designed an MVC architecture with real-time synchronisation and permission management.",
+          "Automated medical-record workflows, wrote unit tests and set up CI with GitHub Actions."
+        ]
+      },
+      "leave": {
+        "name": "Leave Management System",
+        "tagline": "HR leave-request system for a regional health directorate",
+        "context": "Internship at the Regional Health Directorate",
+        "summary": "A full-stack application that handles staff leave requests end to end, from submission to approval.",
+        "points": [
+          "Built the Laravel 10 backend and Angular 15 frontend with secure authentication.",
+          "Added PDF export and automated email notifications.",
+          "Optimised SQL queries and introduced a Redis cache to cut response times."
+        ]
+      }
+    }
+  },
+  "skills": {
+    "eyebrow": "Toolbox",
+    "title": "Technical skills",
+    "subtitle": "The technologies I use to design, build and ship intelligent applications.",
+    "groups": {
+      "ai": "AI & Machine Learning",
+      "frontend": "Front-end & Mobile",
+      "backend": "Back-end",
+      "data": "Databases & Caching",
+      "devops": "DevOps & Cloud",
+      "automation": "Automation & Scripting",
+      "security": "Networking & Security",
+      "systems": "Systems & Programming",
+      "tools": "Tools & Methodologies",
+      "architecture": "Architecture & Best Practices"
+    },
+    "terms": {
+      "cnn": "CNN",
+      "pca": "PCA",
+      "advancedMl": "Advanced Machine Learning",
+      "deepLearning": "Deep Learning",
+      "computerVision": "Computer Vision",
+      "nlp": "NLP",
+      "llms": "LLMs",
+      "workflowAutomation": "Workflow automation",
+      "encryption": "Encryption",
+      "parallelProgramming": "Parallel programming",
+      "iot": "Internet of Things (IoT)",
+      "solid": "SOLID principles",
+      "mvc": "MVC architecture",
+      "microservices": "Microservices",
+      "oop": "OOP",
+      "designPatterns": "Design patterns",
+      "unitTesting": "Unit testing"
+    }
+  },
+  "education": {
+    "eyebrow": "Academic background",
+    "title": "Education & languages",
+    "degrees": "Degrees",
+    "current": "In progress",
+    "items": {
+      "eheim": {
+        "degree": "State Engineering Degree in Computer Engineering — Artificial Intelligence track",
+        "school": "École des Hautes Études d'Ingénierie (EHEIM)",
+        "location": "Oujda"
+      },
+      "ofppt": {
+        "degree": "Specialised Technician Diploma — Full-Stack Web Development",
+        "school": "OFPPT – New Technologies & Offshoring Training Complex",
+        "location": "Oujda"
+      },
+      "isly": {
+        "degree": "Scientific Baccalaureate — Physics & Chemistry",
+        "school": "Lycée Isly",
+        "location": "Oujda"
+      }
+    }
+  },
+  "languages": {
+    "title": "Languages",
+    "names": {
+      "ar": "Arabic",
+      "fr": "French",
+      "en": "English",
+      "de": "German"
+    },
+    "levels": {
+      "native": "Native",
+      "fluent": "Fluent",
+      "advanced": "Advanced"
+    }
+  },
+  "achievements": {
+    "eyebrow": "Beyond the classroom",
+    "title": "Certifications & achievements",
+    "certifications": "Certifications",
+    "hackathon": "Hackathon",
+    "interests": "Interests",
+    "miathon": {
+      "title": "MIATHON'01 — 1st AI Hackathon",
+      "org": "Mohammed First University, Oujda",
+      "desc": "Participated in the university's first hackathon dedicated to artificial intelligence."
+    },
+    "watch": {
+      "title": "Technology watch",
+      "desc": "Actively following trends in AI, cloud computing and DevOps."
+    },
+    "oss": {
+      "title": "Open source",
+      "desc": "Contributing to open-source projects on GitHub."
+    }
+  },
+  "community": {
+    "eyebrow": "Visitor space",
+    "title": "Community wall",
+    "subtitle": "Thanks for stopping by! Leave a like or a short message — I read every single one.",
+    "likeTitle": "Enjoyed this portfolio?",
+    "likeSubtitle": "A like takes one click and means a lot.",
+    "likes": "likes",
+    "like": "Like this portfolio",
+    "unlike": "Remove your like",
+    "leaveMessage": "Leave a message",
+    "name": "Your name",
+    "message": "Your message…",
+    "pickEmoji": "Pick a reaction",
+    "post": "Post message",
+    "posting": "Posting…",
+    "posted": "Posted, thank you!",
+    "error": "Could not post your message. Please try again later.",
+    "messages": "Messages",
+    "empty": "Be the first to leave a message!"
+  },
+  "contact": {
+    "eyebrow": "Work with me",
+    "title": "Let's talk",
+    "subtitle": "Have an internship offer, a project or a question? Send me a message — I usually reply within a day.",
+    "info": "Contact details",
+    "socials": "Find me online",
+    "required": "required",
+    "fullName": "Full name",
+    "fullNamePlaceholder": "Jane Doe",
+    "company": "Company",
+    "companyPlaceholder": "Company name",
+    "email": "Email address",
+    "emailPlaceholder": "you@company.com",
+    "subject": "Subject",
+    "selectTopic": "Select a topic…",
+    "topics": {
+      "internship": "PFE internship offer",
+      "job": "Job opportunity",
+      "collaboration": "Project collaboration",
+      "freelance": "Freelance work",
+      "general": "General inquiry"
+    },
+    "message": "Message",
+    "messagePlaceholder": "Tell me about your opportunity, project or question…",
+    "send": "Send message",
+    "sending": "Sending…",
+    "cooldown": "Please wait {{seconds}}s",
+    "sentTitle": "Message sent successfully!",
+    "sendAgainIn": "You can send another message in {{seconds}} seconds.",
+    "note": "You'll see a personalised confirmation right after sending.",
+    "successTitle": "Message received!",
+    "successText": "Here is your confirmation — I'll reply within 24–48 hours:",
+    "sendAnother": "Send another message",
+    "error": "Something went wrong. Please email me directly at",
+    "fromCompany": " from {{company}}",
+    "autoReply": "Dear {{name}},\n\nThank you{{company}} for reaching out through my portfolio! I've received your message about \"{{subject}}\" and really appreciate you taking the time to write.\n\nI'll read it carefully and get back to you as soon as possible, usually within 24 to 48 hours.\n\nBest regards,\nLoqman Makouri\n{{email}}"
+  },
+  "footer": {
+    "tagline": "AI engineering student · Full-stack developer",
+    "rights": "All rights reserved.",
+    "built": "Built with React, Tailwind CSS & Firebase"
+  }
 }

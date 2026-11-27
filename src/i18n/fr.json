@@ -1,111 +1,356 @@
 {
-  "nav": { "about": "À propos", "skills": "Compétences", "experience": "Expérience", "projects": "Projets", "education": "Formation", "community": "Communauté", "contact": "Contact" },
-  "splashRole": "Ingénieur logiciel · Portfolio",
-  "splashTags": ["Full Stack", "IA", "Maroc"],
-  "loading": "Chargement",
-  "fullStackDev": "Développeur Full Stack",
-  "heroSub": "Génie informatique · EHEI Oujda · Dernière année",
-  "heroBio": "Je suis étudiant en dernière année de génie informatique, passionné par la création de logiciels concrets. Je travaille sur le développement full-stack, les systèmes d’IA et les architectures évolutives, avec une expérience pratique acquise en stages et projets académiques.",
-  "location": "Oujda, Maroc",
-  "available": "Disponible pour des stages",
-  "getInTouch": "Me contacter",
-  "businessInquiry": "Demande professionnelle",
-  "scroll": "défiler",
-  "whatIBuild": "Ce que je construis",
-  "technicalSkills": "Compétences techniques",
-  "professionalJourney": "Parcours professionnel",
-  "workExperience": "Expérience professionnelle",
-  "thingsIBuilt": "Mes réalisations",
-  "featuredProjects": "Projets sélectionnés",
-  "projectsSub": "Une sélection de projets en santé, gov-tech, IA, mobile et plateformes web.",
-  "academicBackground": "Parcours académique",
-  "education": "Formation &",
-  "languages": "Langues",
-  "degrees": "Diplômes",
-  "languagesSpoken": "Langues parlées",
-  "visitorSpace": "Espace visiteurs",
-  "communityWall": "Mur communautaire",
-  "communitySub": "Si vous êtes arrivé jusqu’ici, merci pour votre visite. N’hésitez pas à laisser un message.",
-  "enjoyedPortfolio": "Vous avez aimé ce portfolio ?",
-  "showLove": "Montrez votre soutien avec un like. Cela compte beaucoup.",
-  "likes": "j’aime",
-  "leaveMessage": "Laisser un message",
-  "yourName": "Votre nom",
-  "yourMessage": "Votre message…",
-  "pickEmoji": "Choisir une réaction emoji",
-  "postMessage": "Publier →",
-  "posting": "Publication…",
-  "posted": "✓ Publié !",
-  "messages": "Messages",
-  "beFirst": "Soyez le premier à laisser un message !",
-  "workWithMe": "Travaillons ensemble",
-  "businessContact": "Contact professionnel",
-  "contactSub": "Un projet, une offre d’emploi ou envie de parler tech ? Envoyez-moi un message. Je réponds généralement sous un jour.",
-  "fullName": "Nom complet",
-  "company": "Entreprise",
-  "emailAddress": "Adresse email",
-  "subject": "Sujet",
-  "message": "Message",
-  "messagePlaceholder": "Parlez-moi de votre projet, opportunité ou question…",
-  "selectTopic": "Choisir un sujet…",
-  "sendMessage": "Envoyer →",
-  "sending": "Envoi…",
-  "confirmation": "✨ Vous recevrez instantanément une confirmation personnalisée",
-  "jobOpp": "Offre d’emploi",
-  "internship": "Offre de stage",
-  "collaboration": "Collaboration projet",
-  "freelance": "Mission freelance",
-  "general": "Demande générale",
-  "socialProfiles": "Profils sociaux",
-  "openTo": "Ouvert aux opportunités",
-  "readMore": "Lire plus",
-  "collapse": "Réduire",
-  "builtWith": "Construit avec",
-  "filterAll": "Tous",
-  "messageReceived": "Message reçu !",
-  "confirmationMsg": "Voici votre confirmation. Loqman répondra sous 24 à 48 h :",
-  "sendAnother": "Envoyer un autre message",
-  "errorMsg": "Une erreur s’est produite. Veuillez écrire directement à",
-  "fromCompany": "de",
-  "autoReply": "Bonjour {{name}},\n\nMerci{{company}} de m’avoir contacté via mon portfolio ! J’ai bien reçu votre message concernant « {{subject}} » et j’apprécie vraiment le temps que vous avez pris pour écrire.\n\nJe vais lire votre message avec attention et vous répondre dès que possible, généralement sous 24 à 48 heures.\n\nCordialement,\nLoqman Makouri\n📧 loqmanmakouri66@gmail.com",
-  "emailLabel": "Email",
-  "phoneLabel": "Téléphone",
-  "locationLabel": "Localisation",
-  "waitCooldown": "Attendez {{seconds}} s avant de renvoyer",
-  "messageSent": "Message envoyé avec succès !",
-  "sendAgainIn": "Vous pourrez envoyer un autre message dans {{seconds}} secondes",
-  "skillsList": [
-    { "icon": "🌐", "title": "Frontend", "color": "v", "tags": ["React.js", "AngularJS", "TypeScript", "JavaScript", "HTML5", "CSS3"] },
-    { "icon": "⚙️", "title": "Backend", "color": "c", "tags": ["Laravel", "Symfony", "ASP.NET Core", "JEE", "PHP OOP", "Python"] },
-    { "icon": "🗄️", "title": "Bases de données", "color": "f", "tags": ["MySQL", "PostgreSQL", "Oracle", "MongoDB", "NoSQL"] },
-    { "icon": "☁️", "title": "DevOps & Cloud", "color": "a", "tags": ["Docker", "AWS", "Git", "GitLab", "Linux", "CI/CD"] },
-    { "icon": "🤖", "title": "IA & Données", "color": "g", "tags": ["Python IA", "Jupyter", "Anaconda", "Statistiques", "Opt. linéaire"] },
-    { "icon": "🔧", "title": "Systèmes", "color": "v", "tags": ["C", "C++ POO", "Java POO", "TCP/UDP", "Sockets", "EVE-NG"] },
-    { "icon": "📋", "title": "Méthodes", "color": "c", "tags": ["Scrum", "Jira", "UML", "Merise", "Agile"] },
-    { "icon": "📱", "title": "Mobile & API", "color": "f", "tags": ["Cordova", "REST API", "Web-to-Mobile", "Full Stack"] }
-  ],
-  "experienceList": [
-    { "icon": "🏥", "title": "Stage systèmes informatiques", "org": "CHU Mohammed VI d’Oujda", "period": "Juil. 2025 — Sep. 2025", "type": "Stage", "desc": "Conception et développement d’une plateforme intelligente de suivi médecin-patient pour l’un des plus grands hôpitaux universitaires de l’est du Maroc. Modèle de données, API REST et interface web complète pour le personnel médical.", "tags": [{ "l": "Laravel", "c": "c" }, { "l": "MySQL", "c": "c" }, { "l": "REST API", "c": "a" }, { "l": "Santé", "c": "g" }] },
-    { "icon": "🏛️", "title": "Stage développement digital", "org": "Direction Régionale de la Santé — Oujda", "period": "Mar. 2024 — Avr. 2024", "type": "Stage", "desc": "Développement et déploiement d’un système complet de gestion des congés pour la Direction Régionale de la Santé, de l’analyse du besoin jusqu’à la mise en production.", "tags": [{ "l": "PHP POO", "c": "v" }, { "l": "Oracle DB", "c": "f" }, { "l": "Bootstrap", "c": "v" }, { "l": "Gov Tech", "c": "g" }] }
-  ],
-  "projectList": [
-    { "num": "01", "cat": "IA", "name": "PathFinder — Guide carrière IA", "desc": "Système IA aidant les étudiants à choisir une voie professionnelle grâce à des recommandations personnalisées.", "tags": [{ "l": "Python", "c": "g" }, { "l": "IA/ML", "c": "g" }, { "l": "Full Stack", "c": "v" }] },
-    { "num": "02", "cat": "Application web", "name": "EHEICHATHUB", "desc": "Plateforme de communication temps réel pour le campus EHEI : messagerie, notifications et collaboration.", "tags": [{ "l": "React.js", "c": "v" }, { "l": "Laravel", "c": "c" }, { "l": "WebSockets", "c": "f" }] },
-    { "num": "03", "cat": "Santé", "name": "Plateforme médecin-patient", "desc": "Système intelligent de suivi médical développé au CHU Mohammed VI pour digitaliser le suivi des patients.", "tags": [{ "l": "Laravel", "c": "c" }, { "l": "MySQL", "c": "c" }, { "l": "REST API", "c": "a" }] },
-    { "num": "04", "cat": "Gov Tech", "name": "Gestion des congés", "desc": "Système RH full-stack déployé pour la Direction Régionale de la Santé d’Oujda.", "tags": [{ "l": "PHP POO", "c": "v" }, { "l": "Oracle", "c": "f" }, { "l": "Bootstrap", "c": "v" }] },
-    { "num": "05", "cat": "Mobile", "name": "Weather App — Cordova", "desc": "Application météo multiplateforme convertie du web vers mobile avec Apache Cordova et une API temps réel.", "tags": [{ "l": "Cordova", "c": "a" }, { "l": "JavaScript", "c": "a" }, { "l": "OpenWeather", "c": "c" }] },
-    { "num": "06", "cat": "Réseaux", "name": "Simulation réseau", "desc": "Environnement réseau d’entreprise simulé sous EVE-NG sur Linux : routage, VLANs, switching et sécurité.", "tags": [{ "l": "EVE-NG", "c": "g" }, { "l": "Linux", "c": "g" }, { "l": "Cisco IOS", "c": "c" }] },
-    { "num": "07", "cat": "Application web", "name": "Système de réservation", "desc": "Plateforme de réservation avec gestion intelligente des créneaux, détection des conflits et synchronisation calendrier.", "tags": [{ "l": "Symfony", "c": "c" }, { "l": "MySQL", "c": "c" }, { "l": "AngularJS", "c": "f" }] }
-  ],
-  "educationList": [
-    { "icon": "🎓", "degree": "Génie informatique", "school": "EHEI, Oujda", "period": "2024 — 2027", "note": "Dernière année · Cycle ingénieur" },
-    { "icon": "💻", "degree": "Technicien spécialisé — Web Full Stack", "school": "OFPPT OFSHORING, Oujda", "period": "2022 — 2024", "note": "Front-end & Back-end · Diplôme" },
-    { "icon": "📚", "degree": "Baccalauréat — Sciences physiques", "school": "Isly, Oujda", "period": "2021 — 2022", "note": "" }
-  ],
-  "languageList": [
-    { "flag": "🇲🇦", "name": "Arabe", "level": "Langue maternelle" },
-    { "flag": "🇫🇷", "name": "Français", "level": "Courant" },
-    { "flag": "🇬🇧", "name": "Anglais", "level": "Courant" },
-    { "flag": "🇩🇪", "name": "Allemand", "level": "Intermédiaire" }
-  ]
+  "meta": {
+    "title": "Loqman Makouri — Élève-ingénieur en Intelligence Artificielle",
+    "description": "Portfolio de Loqman Makouri, élève-ingénieur en IA à la recherche d'un stage de fin d'études (PFE) de 4 à 6 mois à partir de février 2027."
+  },
+  "nav": {
+    "about": "À propos",
+    "experience": "Expériences",
+    "projects": "Projets",
+    "skills": "Compétences",
+    "education": "Formation",
+    "achievements": "Réalisations",
+    "community": "Communauté",
+    "contact": "Contact",
+    "language": "Changer de langue",
+    "toggleTheme": "Basculer thème clair / sombre",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "skipToContent": "Aller au contenu",
+    "home": "Retour en haut",
+    "primary": "Navigation principale"
+  },
+  "common": {
+    "present": "Aujourd'hui",
+    "inProgress": "En cours",
+    "close": "Fermer",
+    "backToTop": "Retour en haut",
+    "email": "E-mail",
+    "phone": "Téléphone",
+    "location": "Localisation",
+    "github": "GitHub",
+    "linkedin": "LinkedIn"
+  },
+  "hero": {
+    "status": "Disponible pour un stage PFE · à partir de {{date}}",
+    "greeting": "Bonjour, je suis",
+    "role": "Élève-ingénieur en Intelligence Artificielle",
+    "headline": "Élève-ingénieur en 5ᵉ année de Génie Informatique, option Intelligence Artificielle, à la recherche d'un stage de fin d'études (PFE) de 4 à 6 mois en IA ou en développement Full-Stack à partir de {{date}}.",
+    "ctaContact": "Me contacter",
+    "ctaProjects": "Voir les projets",
+    "location": "Maroc",
+    "photoAlt": "Portrait de Loqman Makouri",
+    "badge": "IA · Full-Stack · DevOps",
+    "scroll": "Défiler"
+  },
+  "stats": {
+    "internships": "Stages",
+    "projects": "Projets",
+    "technologies": "Technologies",
+    "languages": "Langues"
+  },
+  "about": {
+    "eyebrow": "À propos",
+    "title": "Concevoir des logiciels intelligents et prêts pour la production",
+    "p1": "Je suis élève-ingénieur en 5ᵉ année de Génie Informatique (option Intelligence Artificielle) à l'EHEIM Oujda. Au fil de trois stages, j'ai développé des applications web et mobiles utilisées en conditions réelles : une plateforme de suivi médecin-patient, une application terrain pour des techniciens de maintenance industrielle et un système de gestion des congés.",
+    "p2": "J'associe développement Full-Stack, Machine Learning et DevOps pour mener un projet de l'idée au déploiement — architecture propre, tests, CI/CD et conteneurs compris. Autonome et rigoureux, j'aime travailler en équipe.",
+    "traits": ["Autonome", "Rigoureux", "Esprit d'équipe"],
+    "pfe": {
+      "title": "Stage de fin d'études (PFE)",
+      "duration": "Durée",
+      "durationValue": "4 à 6 mois",
+      "start": "Début",
+      "field": "Domaines",
+      "fieldValue": "Intelligence Artificielle · Développement Full-Stack",
+      "school": "École",
+      "schoolValue": "EHEIM Oujda — Diplôme d'ingénieur d'État",
+      "cta": "Proposer un stage"
+    }
+  },
+  "experience": {
+    "eyebrow": "Parcours professionnel",
+    "title": "Expériences de stage",
+    "subtitle": "Trois stages à livrer des applications web et mobiles pour l'industrie et la santé.",
+    "items": {
+      "atis": {
+        "role": "Stagiaire Développeur Mobile",
+        "company": "ATIS – Advanced Trade and Industries",
+        "location": "Casablanca",
+        "team": "Équipe Engineering",
+        "duration": "6 semaines",
+        "points": [
+          "Développement en autonomie d'une application mobile Android permettant aux techniciens de maintenance industrielle de documenter leurs interventions sur le terrain (React Native, TypeScript).",
+          "Implémentation de la capture de photos, vidéos et audio avec envoi au serveur (Camera, Audio, FormData) et du stockage local (AsyncStorage).",
+          "Intégration de l'application au serveur de l'équipe via une API REST (Express.js, MySQL) et tests de fonctionnement avec l'équipe."
+        ]
+      },
+      "chu": {
+        "role": "Stagiaire Ingénieur",
+        "company": "Centre Hospitalo-Universitaire Mohammed VI",
+        "location": "Oujda",
+        "team": "Service Informatique",
+        "duration": "2 mois",
+        "points": [
+          "Développement et déploiement d'une plateforme web de suivi médecin-patient (Laravel 10, React 18, MySQL 8, JWT, API REST).",
+          "Conception d'une architecture Modèle-Vue-Contrôleur (MVC) avec synchronisation en temps réel et gestion des autorisations.",
+          "Automatisation du traitement des dossiers médicaux (workflows), mise en place de tests unitaires et de l'intégration continue avec GitHub Actions."
+        ]
+      },
+      "drs": {
+        "role": "Stagiaire Développeur Full-Stack",
+        "company": "Direction Régionale de la Santé de l'Oriental",
+        "location": "Oujda",
+        "team": "Service Informatique",
+        "duration": "6 semaines",
+        "points": [
+          "Conception et développement d'un système de gestion des congés (backend Laravel 10, frontend Angular 15) avec authentification sécurisée, export PDF et notifications e-mail automatisées.",
+          "Optimisation des requêtes SQL et mise en place d'un cache Redis pour accélérer les temps de réponse."
+        ]
+      }
+    }
+  },
+  "projects": {
+    "eyebrow": "Réalisations",
+    "title": "Projets",
+    "subtitle": "Projets académiques et de stage en IA, Full-Stack et mobile. Cliquez sur une carte pour plus de détails.",
+    "filterLabel": "Filtrer les projets par catégorie",
+    "filters": {
+      "all": "Tous",
+      "ai": "IA / ML",
+      "fullstack": "Full-Stack",
+      "mobile": "Mobile",
+      "internship": "Stages"
+    },
+    "types": {
+      "academic": "Projet académique",
+      "internship": "Projet de stage"
+    },
+    "viewDetails": "Voir les détails",
+    "highlights": "Contributions clés",
+    "stack": "Stack technique",
+    "context": "Contexte",
+    "moreOnGithub": "Plus sur GitHub",
+    "empty": "Aucun projet dans cette catégorie pour le moment.",
+    "items": {
+      "committed": {
+        "name": "Committed",
+        "tagline": "Plateforme collaborative de revue de code assistée par IA",
+        "context": "Projet de fin d'année",
+        "summary": "Une plateforme web de revue de code automatisée par IA : détection de bugs, suggestions d'optimisation et reporting en temps réel.",
+        "points": [
+          "Conception d'une architecture microservices (Spring Boot, Symfony, Flask) avec un frontend collaboratif React 18.",
+          "Implémentation d'un système de détection de bugs IA/ML en Python et de la synchronisation en temps réel (Redis, WebSockets).",
+          "Mise en place d'un pipeline CI/CD (Docker, Docker Compose, Nginx) avec orchestration de conteneurs."
+        ]
+      },
+      "pathfinder": {
+        "name": "PathFinder",
+        "tagline": "Système d'orientation académique intelligent par Machine Learning",
+        "context": "Projet de Machine Learning",
+        "summary": "Recommande des filières et des métiers aux étudiants grâce à un modèle entraîné sur des données réelles.",
+        "points": [
+          "Entraînement d'un modèle de Machine Learning (Scikit-learn, Pandas) sur des données réelles pour recommander des filières et des métiers.",
+          "Développement d'une API REST (FastAPI, Flask) exposant le modèle à une interface React 18 responsive, conteneurisée avec Docker."
+        ]
+      },
+      "eheichathub": {
+        "name": "EHEICHATHUB",
+        "tagline": "Réseau social et plateforme de communication universitaire",
+        "context": "Projet de synthèse",
+        "summary": "Une plateforme de communication pour étudiants et enseignants : messagerie, partage de ressources et groupes.",
+        "points": [
+          "Conception d'un backend PHP 8 en programmation orientée objet suivant le pattern MVC, avec un frontend JavaScript ES6 (AJAX).",
+          "Développement d'une messagerie en temps réel (WebSockets) avec notifications automatisées."
+        ]
+      },
+      "fieldapp": {
+        "name": "Application de maintenance terrain",
+        "tagline": "Application Android pour documenter les interventions de maintenance industrielle",
+        "context": "Stage chez ATIS",
+        "summary": "Une application mobile qui permet aux techniciens d'enregistrer leurs interventions sur site avec photos, vidéos et audio, puis de les envoyer au serveur de l'entreprise.",
+        "points": [
+          "Développement en autonomie de l'application Android avec React Native et TypeScript.",
+          "Capture de photos, vidéos et audio avec envoi au serveur et stockage local avec AsyncStorage.",
+          "Connexion de l'application à l'API REST Express.js / MySQL de l'équipe et tests avec l'équipe Engineering."
+        ]
+      },
+      "medtrack": {
+        "name": "Plateforme de suivi médecin-patient",
+        "tagline": "Plateforme web de suivi médical pour un centre hospitalo-universitaire",
+        "context": "Stage au CHU Mohammed VI",
+        "summary": "Une plateforme web qui numérise le suivi entre médecins et patients, déployée pour le service informatique de l'hôpital.",
+        "points": [
+          "Développement et déploiement de la plateforme avec Laravel 10, React 18, MySQL 8 et une authentification JWT.",
+          "Conception d'une architecture MVC avec synchronisation en temps réel et gestion des autorisations.",
+          "Automatisation des workflows des dossiers médicaux, tests unitaires et CI avec GitHub Actions."
+        ]
+      },
+      "leave": {
+        "name": "Système de gestion des congés",
+        "tagline": "Gestion RH des demandes de congé pour une direction régionale de la santé",
+        "context": "Stage à la Direction Régionale de la Santé",
+        "summary": "Une application Full-Stack qui gère les demandes de congé du personnel de bout en bout, de la saisie à la validation.",
+        "points": [
+          "Développement du backend Laravel 10 et du frontend Angular 15 avec authentification sécurisée.",
+          "Ajout de l'export PDF et de notifications e-mail automatisées.",
+          "Optimisation des requêtes SQL et mise en place d'un cache Redis pour réduire les temps de réponse."
+        ]
+      }
+    }
+  },
+  "skills": {
+    "eyebrow": "Boîte à outils",
+    "title": "Compétences techniques",
+    "subtitle": "Les technologies que j'utilise pour concevoir, développer et livrer des applications intelligentes.",
+    "groups": {
+      "ai": "Intelligence Artificielle & Machine Learning",
+      "frontend": "Front-end & Mobile",
+      "backend": "Back-end",
+      "data": "Bases de données & cache",
+      "devops": "DevOps & Cloud",
+      "automation": "Automatisation & scripting",
+      "security": "Réseaux & sécurité",
+      "systems": "Systèmes & programmation",
+      "tools": "Outils & méthodologies",
+      "architecture": "Architecture & bonnes pratiques"
+    },
+    "terms": {
+      "cnn": "CNN",
+      "pca": "ACP",
+      "advancedMl": "Machine Learning avancé",
+      "deepLearning": "Deep Learning",
+      "computerVision": "Vision artificielle",
+      "nlp": "NLP",
+      "llms": "LLMs",
+      "workflowAutomation": "Automatisation de workflows",
+      "encryption": "Chiffrement",
+      "parallelProgramming": "Programmation parallèle",
+      "iot": "Internet des Objets (IoT)",
+      "solid": "Principes SOLID",
+      "mvc": "Architecture MVC",
+      "microservices": "Microservices",
+      "oop": "POO",
+      "designPatterns": "Design patterns",
+      "unitTesting": "Tests unitaires"
+    }
+  },
+  "education": {
+    "eyebrow": "Parcours académique",
+    "title": "Formation & langues",
+    "degrees": "Diplômes",
+    "current": "En cours",
+    "items": {
+      "eheim": {
+        "degree": "Diplôme d'Ingénieur d'État en Génie Informatique — option Intelligence Artificielle",
+        "school": "École des Hautes Études d'Ingénierie (EHEIM)",
+        "location": "Oujda"
+      },
+      "ofppt": {
+        "degree": "Technicien Spécialisé en Développement Web Full-Stack",
+        "school": "OFPPT – Complexe de Formation en Nouvelles Technologies et Offshoring",
+        "location": "Oujda"
+      },
+      "isly": {
+        "degree": "Baccalauréat Scientifique — Sciences Physiques et Chimie",
+        "school": "Lycée Isly",
+        "location": "Oujda"
+      }
+    }
+  },
+  "languages": {
+    "title": "Langues",
+    "names": {
+      "ar": "Arabe",
+      "fr": "Français",
+      "en": "Anglais",
+      "de": "Allemand"
+    },
+    "levels": {
+      "native": "Langue maternelle",
+      "fluent": "Courant",
+      "advanced": "Avancé"
+    }
+  },
+  "achievements": {
+    "eyebrow": "Au-delà des cours",
+    "title": "Certifications & réalisations",
+    "certifications": "Certifications",
+    "hackathon": "Hackathon",
+    "interests": "Centres d'intérêt",
+    "miathon": {
+      "title": "MIATHON'01 — 1er Hackathon IA",
+      "org": "Université Mohammed Premier, Oujda",
+      "desc": "Participation au premier hackathon de l'université consacré à l'intelligence artificielle."
+    },
+    "watch": {
+      "title": "Veille technologique",
+      "desc": "Suivi actif des tendances en IA, Cloud Computing et DevOps."
+    },
+    "oss": {
+      "title": "Open source",
+      "desc": "Contributions à des projets open source sur GitHub."
+    }
+  },
+  "community": {
+    "eyebrow": "Espace visiteurs",
+    "title": "Mur de la communauté",
+    "subtitle": "Merci de votre visite ! Laissez un like ou un petit message — je les lis tous.",
+    "likeTitle": "Ce portfolio vous a plu ?",
+    "likeSubtitle": "Un like ne prend qu'un clic et me fait très plaisir.",
+    "likes": "likes",
+    "like": "Aimer ce portfolio",
+    "unlike": "Retirer votre like",
+    "leaveMessage": "Laisser un message",
+    "name": "Votre nom",
+    "message": "Votre message…",
+    "pickEmoji": "Choisissez une réaction",
+    "post": "Publier le message",
+    "posting": "Publication…",
+    "posted": "Publié, merci !",
+    "error": "Impossible de publier votre message. Réessayez plus tard.",
+    "messages": "Messages",
+    "empty": "Soyez le premier à laisser un message !"
+  },
+  "contact": {
+    "eyebrow": "Travaillons ensemble",
+    "title": "Discutons",
+    "subtitle": "Une offre de stage, un projet ou une question ? Envoyez-moi un message — je réponds généralement sous 24 h.",
+    "info": "Coordonnées",
+    "socials": "Retrouvez-moi en ligne",
+    "required": "obligatoire",
+    "fullName": "Nom complet",
+    "fullNamePlaceholder": "Jeanne Dupont",
+    "company": "Entreprise",
+    "companyPlaceholder": "Nom de l'entreprise",
+    "email": "Adresse e-mail",
+    "emailPlaceholder": "vous@entreprise.com",
+    "subject": "Sujet",
+    "selectTopic": "Choisissez un sujet…",
+    "topics": {
+      "internship": "Offre de stage PFE",
+      "job": "Opportunité d'emploi",
+      "collaboration": "Collaboration sur un projet",
+      "freelance": "Mission freelance",
+      "general": "Demande générale"
+    },
+    "message": "Message",
+    "messagePlaceholder": "Parlez-moi de votre opportunité, de votre projet ou de votre question…",
+    "send": "Envoyer le message",
+    "sending": "Envoi…",
+    "cooldown": "Patientez {{seconds}} s",
+    "sentTitle": "Message envoyé avec succès !",
+    "sendAgainIn": "Vous pourrez envoyer un autre message dans {{seconds}} secondes.",
+    "note": "Vous verrez une confirmation personnalisée juste après l'envoi.",
+    "successTitle": "Message reçu !",
+    "successText": "Voici votre confirmation — je vous réponds sous 24 à 48 h :",
+    "sendAnother": "Envoyer un autre message",
+    "error": "Une erreur est survenue. Écrivez-moi directement à",
+    "fromCompany": " de la part de {{company}}",
+    "autoReply": "Bonjour {{name}},\n\nMerci{{company}} de m'avoir contacté via mon portfolio ! J'ai bien reçu votre message concernant « {{subject}} » et je vous remercie d'avoir pris le temps de m'écrire.\n\nJe vais le lire attentivement et vous répondre dès que possible, généralement sous 24 à 48 heures.\n\nBien cordialement,\nLoqman Makouri\n{{email}}"
+  },
+  "footer": {
+    "tagline": "Élève-ingénieur en IA · Développeur Full-Stack",
+    "rights": "Tous droits réservés.",
+    "built": "Réalisé avec React, Tailwind CSS & Firebase"
+  }
 }

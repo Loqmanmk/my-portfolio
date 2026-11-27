@@ -1,111 +1,356 @@
 {
-  "nav": { "about": "Sobre mí", "skills": "Habilidades", "experience": "Experiencia", "projects": "Proyectos", "education": "Formación", "community": "Comunidad", "contact": "Contacto" },
-  "splashRole": "Ingeniero de software · Portafolio",
-  "splashTags": ["Full Stack", "IA", "Marruecos"],
-  "loading": "Cargando",
-  "fullStackDev": "Desarrollador Full Stack",
-  "heroSub": "Ingeniería informática · EHEI Oujda · Último año",
-  "heroBio": "Soy estudiante de último año de Ingeniería Informática y me apasiona crear software útil en el mundo real. Me enfoco en desarrollo full-stack, sistemas de IA y arquitecturas escalables, con experiencia práctica en prácticas y proyectos académicos.",
-  "location": "Oujda, Marruecos",
-  "available": "Disponible para prácticas",
-  "getInTouch": "Contactar",
-  "businessInquiry": "Consulta profesional",
-  "scroll": "desplazar",
-  "whatIBuild": "Lo que construyo",
-  "technicalSkills": "Habilidades técnicas",
-  "professionalJourney": "Trayectoria profesional",
-  "workExperience": "Experiencia laboral",
-  "thingsIBuilt": "Proyectos realizados",
-  "featuredProjects": "Proyectos destacados",
-  "projectsSub": "Una selección de proyectos en salud, gov-tech, IA, móvil y plataformas web.",
-  "academicBackground": "Formación académica",
-  "education": "Formación e",
-  "languages": "Idiomas",
-  "degrees": "Títulos",
-  "languagesSpoken": "Idiomas hablados",
-  "visitorSpace": "Espacio de visitantes",
-  "communityWall": "Muro de la comunidad",
-  "communitySub": "Si llegaste hasta aquí, gracias por visitar. Puedes dejar un mensaje; leo cada uno.",
-  "enjoyedPortfolio": "¿Te gustó este portafolio?",
-  "showLove": "Muestra tu apoyo con un like. Significa mucho.",
-  "likes": "likes",
-  "leaveMessage": "Dejar un mensaje",
-  "yourName": "Tu nombre",
-  "yourMessage": "Tu mensaje…",
-  "pickEmoji": "Elige una reacción emoji",
-  "postMessage": "Publicar →",
-  "posting": "Publicando…",
-  "posted": "✓ Publicado",
-  "messages": "Mensajes",
-  "beFirst": "¡Sé la primera persona en dejar un mensaje!",
-  "workWithMe": "Trabaja conmigo",
-  "businessContact": "Contacto profesional",
-  "contactSub": "¿Tienes un proyecto, una oferta o quieres hablar de tecnología? Envíame un mensaje. Normalmente respondo en un día.",
-  "fullName": "Nombre completo",
-  "company": "Empresa",
-  "emailAddress": "Correo electrónico",
-  "subject": "Asunto",
-  "message": "Mensaje",
-  "messagePlaceholder": "Cuéntame sobre tu proyecto, oportunidad o pregunta…",
-  "selectTopic": "Selecciona un tema…",
-  "sendMessage": "Enviar →",
-  "sending": "Enviando…",
-  "confirmation": "✨ Recibirás una confirmación personalizada al instante",
-  "jobOpp": "Oferta de empleo",
-  "internship": "Oferta de prácticas",
-  "collaboration": "Colaboración en proyecto",
-  "freelance": "Trabajo freelance",
-  "general": "Consulta general",
-  "socialProfiles": "Perfiles sociales",
-  "openTo": "Abierto a oportunidades",
-  "readMore": "Leer más",
-  "collapse": "Contraer",
-  "builtWith": "Creado con",
-  "filterAll": "Todos",
-  "messageReceived": "¡Mensaje recibido!",
-  "confirmationMsg": "Aquí está tu confirmación. Loqman responderá en 24-48 h:",
-  "sendAnother": "Enviar otro mensaje",
-  "errorMsg": "Algo salió mal. Escribe directamente a",
-  "fromCompany": "de",
-  "autoReply": "Hola {{name}},\n\nGracias{{company}} por contactarme a través de mi portafolio. Recibí tu mensaje sobre \"{{subject}}\" y aprecio mucho que hayas tomado el tiempo de escribir.\n\nRevisaré tu mensaje con atención y responderé lo antes posible, normalmente en 24 a 48 horas.\n\nSaludos,\nLoqman Makouri\n📧 loqmanmakouri66@gmail.com",
-  "emailLabel": "Email",
-  "phoneLabel": "Teléfono",
-  "locationLabel": "Ubicación",
-  "waitCooldown": "Espera {{seconds}} s antes de enviar otra vez",
-  "messageSent": "¡Mensaje enviado con éxito!",
-  "sendAgainIn": "Puedes enviar otro mensaje en {{seconds}} segundos",
-  "skillsList": [
-    { "icon": "🌐", "title": "Frontend", "color": "v", "tags": ["React.js", "AngularJS", "TypeScript", "JavaScript", "HTML5", "CSS3"] },
-    { "icon": "⚙️", "title": "Backend", "color": "c", "tags": ["Laravel", "Symfony", "ASP.NET Core", "JEE", "PHP OOP", "Python"] },
-    { "icon": "🗄️", "title": "Bases de datos", "color": "f", "tags": ["MySQL", "PostgreSQL", "Oracle", "MongoDB", "NoSQL"] },
-    { "icon": "☁️", "title": "DevOps y Cloud", "color": "a", "tags": ["Docker", "AWS", "Git", "GitLab", "Linux", "CI/CD"] },
-    { "icon": "🤖", "title": "IA y datos", "color": "g", "tags": ["Python IA", "Jupyter", "Anaconda", "Estadística", "Opt. lineal"] },
-    { "icon": "🔧", "title": "Sistemas", "color": "v", "tags": ["C", "C++ OOP", "Java OOP", "TCP/UDP", "Sockets", "EVE-NG"] },
-    { "icon": "📋", "title": "Métodos", "color": "c", "tags": ["Scrum", "Jira", "UML", "Merise", "Agile"] },
-    { "icon": "📱", "title": "Móvil y API", "color": "f", "tags": ["Cordova", "REST API", "Web-to-Mobile", "Full Stack"] }
-  ],
-  "experienceList": [
-    { "icon": "🏥", "title": "Prácticas en sistemas IT", "org": "CHU Mohammed VI de Oujda", "period": "Jul. 2025 — Sep. 2025", "type": "Prácticas", "desc": "Diseño y desarrollo de una plataforma inteligente de seguimiento médico-paciente para uno de los mayores hospitales universitarios del este de Marruecos, con modelo de datos, API REST e interfaz web.", "tags": [{ "l": "Laravel", "c": "c" }, { "l": "MySQL", "c": "c" }, { "l": "REST API", "c": "a" }, { "l": "Salud", "c": "g" }] },
-    { "icon": "🏛️", "title": "Prácticas de desarrollo digital", "org": "Dirección Regional de Salud — Oujda", "period": "Mar. 2024 — Abr. 2024", "type": "Prácticas", "desc": "Construcción y despliegue de un sistema completo de gestión de permisos para la Dirección Regional de Salud, desde requisitos hasta producción.", "tags": [{ "l": "PHP OOP", "c": "v" }, { "l": "Oracle DB", "c": "f" }, { "l": "Bootstrap", "c": "v" }, { "l": "Gov Tech", "c": "g" }] }
-  ],
-  "projectList": [
-    { "num": "01", "cat": "IA", "name": "PathFinder — Guía profesional IA", "desc": "Sistema de IA que ayuda a estudiantes a elegir carrera con recomendaciones personalizadas.", "tags": [{ "l": "Python", "c": "g" }, { "l": "IA/ML", "c": "g" }, { "l": "Full Stack", "c": "v" }] },
-    { "num": "02", "cat": "App web", "name": "EHEICHATHUB", "desc": "Plataforma de comunicación en tiempo real para EHEI: mensajería, notificaciones y colaboración.", "tags": [{ "l": "React.js", "c": "v" }, { "l": "Laravel", "c": "c" }, { "l": "WebSockets", "c": "f" }] },
-    { "num": "03", "cat": "Salud", "name": "Plataforma médico-paciente", "desc": "Sistema inteligente de seguimiento médico desarrollado en CHU Mohammed VI para digitalizar el seguimiento de pacientes.", "tags": [{ "l": "Laravel", "c": "c" }, { "l": "MySQL", "c": "c" }, { "l": "REST API", "c": "a" }] },
-    { "num": "04", "cat": "Gov Tech", "name": "Gestión de permisos", "desc": "Sistema HR full-stack desplegado para la Dirección Regional de Salud de Oujda.", "tags": [{ "l": "PHP OOP", "c": "v" }, { "l": "Oracle", "c": "f" }, { "l": "Bootstrap", "c": "v" }] },
-    { "num": "05", "cat": "Móvil", "name": "Weather App — Cordova", "desc": "Aplicación meteorológica multiplataforma convertida de web a móvil con Apache Cordova.", "tags": [{ "l": "Cordova", "c": "a" }, { "l": "JavaScript", "c": "a" }, { "l": "OpenWeather", "c": "c" }] },
-    { "num": "06", "cat": "Redes", "name": "Simulación de red", "desc": "Entorno completo de red empresarial simulado en EVE-NG sobre Linux: routing, VLANs, switching y seguridad.", "tags": [{ "l": "EVE-NG", "c": "g" }, { "l": "Linux", "c": "g" }, { "l": "Cisco IOS", "c": "c" }] },
-    { "num": "07", "cat": "App web", "name": "Sistema de reservas", "desc": "Plataforma de reservas con gestión inteligente de horarios, detección de conflictos y sincronización de calendario.", "tags": [{ "l": "Symfony", "c": "c" }, { "l": "MySQL", "c": "c" }, { "l": "AngularJS", "c": "f" }] }
-  ],
-  "educationList": [
-    { "icon": "🎓", "degree": "Ingeniería informática", "school": "EHEI, Oujda", "period": "2024 — 2027", "note": "Último año · Ciclo de ingeniería" },
-    { "icon": "💻", "degree": "Técnico especializado — Web Full Stack", "school": "OFPPT OFSHORING, Oujda", "period": "2022 — 2024", "note": "Front-end y Back-end · Diploma" },
-    { "icon": "📚", "degree": "Bachillerato — Ciencias físicas", "school": "Isly, Oujda", "period": "2021 — 2022", "note": "" }
-  ],
-  "languageList": [
-    { "flag": "🇲🇦", "name": "Árabe", "level": "Nativo" },
-    { "flag": "🇫🇷", "name": "Francés", "level": "Fluido" },
-    { "flag": "🇬🇧", "name": "Inglés", "level": "Fluido" },
-    { "flag": "🇩🇪", "name": "Alemán", "level": "Intermedio" }
-  ]
+  "meta": {
+    "title": "Loqman Makouri — Estudiante de Ingeniería en Inteligencia Artificial",
+    "description": "Portafolio de Loqman Makouri, estudiante de ingeniería en IA que busca unas prácticas de fin de estudios (PFE) de 4 a 6 meses a partir de febrero de 2027."
+  },
+  "nav": {
+    "about": "Sobre mí",
+    "experience": "Experiencia",
+    "projects": "Proyectos",
+    "skills": "Habilidades",
+    "education": "Formación",
+    "achievements": "Logros",
+    "community": "Comunidad",
+    "contact": "Contacto",
+    "language": "Cambiar idioma",
+    "toggleTheme": "Cambiar tema claro / oscuro",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "skipToContent": "Ir al contenido",
+    "home": "Volver arriba",
+    "primary": "Navegación principal"
+  },
+  "common": {
+    "present": "Actualidad",
+    "inProgress": "En curso",
+    "close": "Cerrar",
+    "backToTop": "Volver arriba",
+    "email": "Correo",
+    "phone": "Teléfono",
+    "location": "Ubicación",
+    "github": "GitHub",
+    "linkedin": "LinkedIn"
+  },
+  "hero": {
+    "status": "Disponible para prácticas PFE · desde {{date}}",
+    "greeting": "Hola, soy",
+    "role": "Estudiante de Ingeniería en IA",
+    "headline": "Estudiante de 5.º año de Ingeniería Informática, especialidad Inteligencia Artificial, en busca de unas prácticas de fin de estudios (PFE) de 4 a 6 meses en IA o desarrollo Full-Stack a partir de {{date}}.",
+    "ctaContact": "Contactar",
+    "ctaProjects": "Ver proyectos",
+    "location": "Marruecos",
+    "photoAlt": "Retrato de Loqman Makouri",
+    "badge": "IA · Full-Stack · DevOps",
+    "scroll": "Desplazar"
+  },
+  "stats": {
+    "internships": "Prácticas",
+    "projects": "Proyectos",
+    "technologies": "Tecnologías",
+    "languages": "Idiomas"
+  },
+  "about": {
+    "eyebrow": "Sobre mí",
+    "title": "Creando software inteligente y listo para producción",
+    "p1": "Soy estudiante de 5.º año de Ingeniería Informática (especialidad Inteligencia Artificial) en EHEIM Oujda. En tres prácticas he desarrollado aplicaciones web y móviles usadas en entornos reales: una plataforma de seguimiento médico-paciente, una app de campo para técnicos de mantenimiento industrial y un sistema de gestión de vacaciones.",
+    "p2": "Combino desarrollo Full-Stack, Machine Learning y DevOps para llevar un proyecto de la idea al despliegue, con arquitectura limpia, pruebas, CI/CD y contenedores. Soy autónomo y riguroso, y disfruto trabajando en equipo.",
+    "traits": ["Autónomo", "Riguroso", "Trabajo en equipo"],
+    "pfe": {
+      "title": "Prácticas de fin de estudios (PFE)",
+      "duration": "Duración",
+      "durationValue": "De 4 a 6 meses",
+      "start": "Inicio",
+      "field": "Áreas",
+      "fieldValue": "Inteligencia Artificial · Desarrollo Full-Stack",
+      "school": "Escuela",
+      "schoolValue": "EHEIM Oujda — Título de Ingeniero de Estado",
+      "cta": "Hablar de unas prácticas"
+    }
+  },
+  "experience": {
+    "eyebrow": "Trayectoria profesional",
+    "title": "Experiencia en prácticas",
+    "subtitle": "Tres prácticas desarrollando aplicaciones web y móviles para la industria y la sanidad.",
+    "items": {
+      "atis": {
+        "role": "Desarrollador Móvil en prácticas",
+        "company": "ATIS – Advanced Trade and Industries",
+        "location": "Casablanca",
+        "team": "Equipo de Ingeniería",
+        "duration": "6 semanas",
+        "points": [
+          "Desarrollo autónomo de una app Android para que los técnicos de mantenimiento industrial documenten sus intervenciones en campo (React Native, TypeScript).",
+          "Implementación de la captura de fotos, vídeo y audio con envío al servidor (Camera, Audio, FormData) y almacenamiento local (AsyncStorage).",
+          "Integración de la app con el servidor del equipo mediante una API REST (Express.js, MySQL) y pruebas de funcionamiento con el equipo."
+        ]
+      },
+      "chu": {
+        "role": "Ingeniero en prácticas",
+        "company": "Hospital Universitario Mohammed VI (CHU)",
+        "location": "Oujda",
+        "team": "Departamento de Informática",
+        "duration": "2 meses",
+        "points": [
+          "Desarrollo y despliegue de una plataforma web de seguimiento médico-paciente (Laravel 10, React 18, MySQL 8, JWT, API REST).",
+          "Diseño de una arquitectura Modelo-Vista-Controlador (MVC) con sincronización en tiempo real y gestión de permisos.",
+          "Automatización de los flujos de historias clínicas y puesta en marcha de pruebas unitarias e integración continua con GitHub Actions."
+        ]
+      },
+      "drs": {
+        "role": "Desarrollador Full-Stack en prácticas",
+        "company": "Dirección Regional de Salud del Oriental",
+        "location": "Oujda",
+        "team": "Departamento de Informática",
+        "duration": "6 semanas",
+        "points": [
+          "Diseño y desarrollo de un sistema de gestión de vacaciones (backend Laravel 10, frontend Angular 15) con autenticación segura, exportación a PDF y notificaciones automáticas por correo.",
+          "Optimización de consultas SQL e incorporación de una caché Redis para acelerar los tiempos de respuesta."
+        ]
+      }
+    }
+  },
+  "projects": {
+    "eyebrow": "Trabajos seleccionados",
+    "title": "Proyectos",
+    "subtitle": "Proyectos académicos y de prácticas en IA, Full-Stack y desarrollo móvil. Haz clic en una tarjeta para ver los detalles.",
+    "filterLabel": "Filtrar proyectos por categoría",
+    "filters": {
+      "all": "Todos",
+      "ai": "IA / ML",
+      "fullstack": "Full-Stack",
+      "mobile": "Móvil",
+      "internship": "Prácticas"
+    },
+    "types": {
+      "academic": "Proyecto académico",
+      "internship": "Proyecto de prácticas"
+    },
+    "viewDetails": "Ver detalles",
+    "highlights": "Contribuciones clave",
+    "stack": "Stack tecnológico",
+    "context": "Contexto",
+    "moreOnGithub": "Más en GitHub",
+    "empty": "Todavía no hay proyectos en esta categoría.",
+    "items": {
+      "committed": {
+        "name": "Committed",
+        "tagline": "Plataforma colaborativa de revisión de código asistida por IA",
+        "context": "Proyecto de fin de curso",
+        "summary": "Una plataforma web que automatiza la revisión de código con IA: detección de errores, sugerencias de optimización e informes en tiempo real.",
+        "points": [
+          "Diseño de una arquitectura de microservicios (Spring Boot, Symfony, Flask) con un frontend colaborativo en React 18.",
+          "Implementación de un sistema de detección de errores con IA/ML en Python y sincronización en tiempo real (Redis, WebSockets).",
+          "Configuración de un pipeline CI/CD (Docker, Docker Compose, Nginx) con orquestación de contenedores."
+        ]
+      },
+      "pathfinder": {
+        "name": "PathFinder",
+        "tagline": "Sistema inteligente de orientación académica basado en Machine Learning",
+        "context": "Proyecto de Machine Learning",
+        "summary": "Recomienda carreras y profesiones a los estudiantes con un modelo entrenado sobre datos reales.",
+        "points": [
+          "Entrenamiento de un modelo de Machine Learning (Scikit-learn, Pandas) con datos reales para recomendar carreras y profesiones.",
+          "Desarrollo de una API REST (FastAPI, Flask) que expone el modelo a una interfaz responsive en React 18, contenerizada con Docker."
+        ]
+      },
+      "eheichathub": {
+        "name": "EHEICHATHUB",
+        "tagline": "Red social y plataforma de comunicación universitaria",
+        "context": "Proyecto de síntesis",
+        "summary": "Una plataforma de comunicación para estudiantes y profesores: mensajería, recursos compartidos y grupos.",
+        "points": [
+          "Diseño de un backend en PHP 8 orientado a objetos con el patrón MVC y un frontend en JavaScript ES6 (AJAX).",
+          "Desarrollo de una mensajería en tiempo real (WebSockets) con notificaciones automáticas."
+        ]
+      },
+      "fieldapp": {
+        "name": "App de mantenimiento en campo",
+        "tagline": "App Android para documentar intervenciones de mantenimiento industrial",
+        "context": "Prácticas en ATIS",
+        "summary": "Una app móvil que permite a los técnicos registrar sus intervenciones in situ con fotos, vídeo y audio y enviarlas al servidor de la empresa.",
+        "points": [
+          "Desarrollo autónomo de la app Android con React Native y TypeScript.",
+          "Captura de fotos, vídeo y audio con envío al servidor y almacenamiento local con AsyncStorage.",
+          "Conexión con la API REST Express.js / MySQL del equipo y pruebas con el equipo de ingeniería."
+        ]
+      },
+      "medtrack": {
+        "name": "Plataforma de seguimiento médico-paciente",
+        "tagline": "Plataforma web de seguimiento médico para un hospital universitario",
+        "context": "Prácticas en el CHU Mohammed VI",
+        "summary": "Una plataforma web que digitaliza el seguimiento entre médicos y pacientes, desplegada para el departamento de informática del hospital.",
+        "points": [
+          "Desarrollo y despliegue de la plataforma con Laravel 10, React 18, MySQL 8 y autenticación JWT.",
+          "Diseño de una arquitectura MVC con sincronización en tiempo real y gestión de permisos.",
+          "Automatización de los flujos de historias clínicas, pruebas unitarias y CI con GitHub Actions."
+        ]
+      },
+      "leave": {
+        "name": "Sistema de gestión de vacaciones",
+        "tagline": "Sistema de RR. HH. para solicitudes de vacaciones de una dirección regional de salud",
+        "context": "Prácticas en la Dirección Regional de Salud",
+        "summary": "Una aplicación Full-Stack que gestiona las solicitudes de vacaciones del personal de principio a fin, desde la solicitud hasta la aprobación.",
+        "points": [
+          "Desarrollo del backend en Laravel 10 y del frontend en Angular 15 con autenticación segura.",
+          "Exportación a PDF y notificaciones automáticas por correo.",
+          "Optimización de consultas SQL e incorporación de una caché Redis para reducir los tiempos de respuesta."
+        ]
+      }
+    }
+  },
+  "skills": {
+    "eyebrow": "Caja de herramientas",
+    "title": "Habilidades técnicas",
+    "subtitle": "Las tecnologías que uso para diseñar, desarrollar y desplegar aplicaciones inteligentes.",
+    "groups": {
+      "ai": "IA y Machine Learning",
+      "frontend": "Front-end y móvil",
+      "backend": "Back-end",
+      "data": "Bases de datos y caché",
+      "devops": "DevOps y Cloud",
+      "automation": "Automatización y scripting",
+      "security": "Redes y seguridad",
+      "systems": "Sistemas y programación",
+      "tools": "Herramientas y metodologías",
+      "architecture": "Arquitectura y buenas prácticas"
+    },
+    "terms": {
+      "cnn": "CNN",
+      "pca": "PCA",
+      "advancedMl": "Machine Learning avanzado",
+      "deepLearning": "Deep Learning",
+      "computerVision": "Visión artificial",
+      "nlp": "PLN (NLP)",
+      "llms": "LLMs",
+      "workflowAutomation": "Automatización de flujos",
+      "encryption": "Cifrado",
+      "parallelProgramming": "Programación paralela",
+      "iot": "Internet de las cosas (IoT)",
+      "solid": "Principios SOLID",
+      "mvc": "Arquitectura MVC",
+      "microservices": "Microservicios",
+      "oop": "POO",
+      "designPatterns": "Patrones de diseño",
+      "unitTesting": "Pruebas unitarias"
+    }
+  },
+  "education": {
+    "eyebrow": "Formación académica",
+    "title": "Formación e idiomas",
+    "degrees": "Títulos",
+    "current": "En curso",
+    "items": {
+      "eheim": {
+        "degree": "Título de Ingeniero de Estado en Ingeniería Informática — especialidad Inteligencia Artificial",
+        "school": "École des Hautes Études d'Ingénierie (EHEIM)",
+        "location": "Oujda"
+      },
+      "ofppt": {
+        "degree": "Técnico Especializado en Desarrollo Web Full-Stack",
+        "school": "OFPPT – Complejo de Formación en Nuevas Tecnologías y Offshoring",
+        "location": "Oujda"
+      },
+      "isly": {
+        "degree": "Bachillerato Científico — Física y Química",
+        "school": "Lycée Isly",
+        "location": "Oujda"
+      }
+    }
+  },
+  "languages": {
+    "title": "Idiomas",
+    "names": {
+      "ar": "Árabe",
+      "fr": "Francés",
+      "en": "Inglés",
+      "de": "Alemán"
+    },
+    "levels": {
+      "native": "Nativo",
+      "fluent": "Fluido",
+      "advanced": "Avanzado"
+    }
+  },
+  "achievements": {
+    "eyebrow": "Más allá de las aulas",
+    "title": "Certificaciones y logros",
+    "certifications": "Certificaciones",
+    "hackathon": "Hackathon",
+    "interests": "Intereses",
+    "miathon": {
+      "title": "MIATHON'01 — 1.er Hackathon de IA",
+      "org": "Universidad Mohammed Premier, Oujda",
+      "desc": "Participación en el primer hackathon de la universidad dedicado a la inteligencia artificial."
+    },
+    "watch": {
+      "title": "Vigilancia tecnológica",
+      "desc": "Seguimiento activo de las tendencias en IA, Cloud Computing y DevOps."
+    },
+    "oss": {
+      "title": "Código abierto",
+      "desc": "Contribuciones a proyectos de código abierto en GitHub."
+    }
+  },
+  "community": {
+    "eyebrow": "Espacio de visitantes",
+    "title": "Muro de la comunidad",
+    "subtitle": "¡Gracias por tu visita! Deja un like o un mensaje corto; los leo todos.",
+    "likeTitle": "¿Te ha gustado este portafolio?",
+    "likeSubtitle": "Un like solo cuesta un clic y significa mucho.",
+    "likes": "likes",
+    "like": "Dar like a este portafolio",
+    "unlike": "Quitar tu like",
+    "leaveMessage": "Deja un mensaje",
+    "name": "Tu nombre",
+    "message": "Tu mensaje…",
+    "pickEmoji": "Elige una reacción",
+    "post": "Publicar mensaje",
+    "posting": "Publicando…",
+    "posted": "¡Publicado, gracias!",
+    "error": "No se pudo publicar tu mensaje. Inténtalo más tarde.",
+    "messages": "Mensajes",
+    "empty": "¡Sé el primero en dejar un mensaje!"
+  },
+  "contact": {
+    "eyebrow": "Trabajemos juntos",
+    "title": "Hablemos",
+    "subtitle": "¿Tienes una oferta de prácticas, un proyecto o una pregunta? Escríbeme; suelo responder en un día.",
+    "info": "Datos de contacto",
+    "socials": "Encuéntrame en línea",
+    "required": "obligatorio",
+    "fullName": "Nombre completo",
+    "fullNamePlaceholder": "Ana García",
+    "company": "Empresa",
+    "companyPlaceholder": "Nombre de la empresa",
+    "email": "Correo electrónico",
+    "emailPlaceholder": "tu@empresa.com",
+    "subject": "Asunto",
+    "selectTopic": "Elige un tema…",
+    "topics": {
+      "internship": "Oferta de prácticas PFE",
+      "job": "Oportunidad laboral",
+      "collaboration": "Colaboración en un proyecto",
+      "freelance": "Trabajo freelance",
+      "general": "Consulta general"
+    },
+    "message": "Mensaje",
+    "messagePlaceholder": "Cuéntame tu oportunidad, proyecto o pregunta…",
+    "send": "Enviar mensaje",
+    "sending": "Enviando…",
+    "cooldown": "Espera {{seconds}} s",
+    "sentTitle": "¡Mensaje enviado con éxito!",
+    "sendAgainIn": "Podrás enviar otro mensaje en {{seconds}} segundos.",
+    "note": "Verás una confirmación personalizada justo después de enviarlo.",
+    "successTitle": "¡Mensaje recibido!",
+    "successText": "Aquí tienes tu confirmación; responderé en 24–48 horas:",
+    "sendAnother": "Enviar otro mensaje",
+    "error": "Algo ha fallado. Escríbeme directamente a",
+    "fromCompany": " de {{company}}",
+    "autoReply": "Hola {{name}}:\n\n¡Gracias{{company}} por contactar a través de mi portafolio! He recibido tu mensaje sobre «{{subject}}» y agradezco mucho que te hayas tomado el tiempo de escribir.\n\nLo leeré con atención y te responderé lo antes posible, normalmente en 24 a 48 horas.\n\nUn saludo,\nLoqman Makouri\n{{email}}"
+  },
+  "footer": {
+    "tagline": "Estudiante de ingeniería en IA · Desarrollador Full-Stack",
+    "rights": "Todos los derechos reservados.",
+    "built": "Hecho con React, Tailwind CSS y Firebase"
+  }
 }

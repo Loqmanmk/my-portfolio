@@ -1,111 +1,356 @@
 {
-  "nav": { "about": "Über mich", "skills": "Skills", "experience": "Erfahrung", "projects": "Projekte", "education": "Ausbildung", "community": "Community", "contact": "Kontakt" },
-  "splashRole": "Software Engineer · Portfolio",
-  "splashTags": ["Full Stack", "KI", "Marokko"],
-  "loading": "Lädt",
-  "fullStackDev": "Full-Stack-Entwickler",
-  "heroSub": "Computer Engineering · EHEI Oujda · Letztes Studienjahr",
-  "heroBio": "Ich bin Student im letzten Studienjahr Computer Engineering und entwickle gern Software mit echtem Nutzen. Mein Fokus liegt auf Full-Stack-Entwicklung, KI-Systemen und skalierbaren Architekturen, mit praktischer Erfahrung aus Praktika und akademischen Projekten.",
-  "location": "Oujda, Marokko",
-  "available": "Offen für Praktika",
-  "getInTouch": "Kontakt aufnehmen",
-  "businessInquiry": "Geschäftsanfrage",
-  "scroll": "scrollen",
-  "whatIBuild": "Was ich entwickle",
-  "technicalSkills": "Technische Fähigkeiten",
-  "professionalJourney": "Beruflicher Werdegang",
-  "workExperience": "Berufserfahrung",
-  "thingsIBuilt": "Meine Projekte",
-  "featuredProjects": "Ausgewählte Projekte",
-  "projectsSub": "Eine Auswahl von Projekten aus Gesundheit, Gov-Tech, KI, Mobile und Web-Plattformen.",
-  "academicBackground": "Akademischer Hintergrund",
-  "education": "Ausbildung &",
-  "languages": "Sprachen",
-  "degrees": "Abschlüsse",
-  "languagesSpoken": "Gesprochene Sprachen",
-  "visitorSpace": "Besucherbereich",
-  "communityWall": "Community-Pinnwand",
-  "communitySub": "Wenn Sie bis hierher gekommen sind, danke für Ihren Besuch. Hinterlassen Sie gern eine Nachricht.",
-  "enjoyedPortfolio": "Hat Ihnen dieses Portfolio gefallen?",
-  "showLove": "Zeigen Sie es mit einem Like. Das bedeutet mir viel.",
-  "likes": "Likes",
-  "leaveMessage": "Nachricht hinterlassen",
-  "yourName": "Ihr Name",
-  "yourMessage": "Ihre Nachricht…",
-  "pickEmoji": "Emoji-Reaktion wählen",
-  "postMessage": "Nachricht senden →",
-  "posting": "Wird gepostet…",
-  "posted": "✓ Gepostet!",
-  "messages": "Nachrichten",
-  "beFirst": "Seien Sie der Erste mit einer Nachricht!",
-  "workWithMe": "Arbeiten Sie mit mir",
-  "businessContact": "Geschäftskontakt",
-  "contactSub": "Haben Sie ein Projekt, ein Jobangebot oder möchten über Tech sprechen? Schreiben Sie mir. Ich antworte meistens innerhalb eines Tages.",
-  "fullName": "Vollständiger Name",
-  "company": "Unternehmen",
-  "emailAddress": "E-Mail-Adresse",
-  "subject": "Betreff",
-  "message": "Nachricht",
-  "messagePlaceholder": "Erzählen Sie mir von Ihrem Projekt, Ihrer Gelegenheit oder Frage…",
-  "selectTopic": "Thema auswählen…",
-  "sendMessage": "Senden →",
-  "sending": "Wird gesendet…",
-  "confirmation": "✨ Sie erhalten sofort eine personalisierte Bestätigung",
-  "jobOpp": "Stellenangebot",
-  "internship": "Praktikumsangebot",
-  "collaboration": "Projektzusammenarbeit",
-  "freelance": "Freiberufliche Arbeit",
-  "general": "Allgemeine Anfrage",
-  "socialProfiles": "Soziale Profile",
-  "openTo": "Offen für Möglichkeiten",
-  "readMore": "Mehr lesen",
-  "collapse": "Einklappen",
-  "builtWith": "Erstellt mit",
-  "filterAll": "Alle",
-  "messageReceived": "Nachricht erhalten!",
-  "confirmationMsg": "Hier ist Ihre Bestätigung. Loqman antwortet innerhalb von 24-48 Stunden:",
-  "sendAnother": "Weitere Nachricht senden",
-  "errorMsg": "Etwas ist schiefgelaufen. Bitte schreiben Sie direkt an",
-  "fromCompany": "von",
-  "autoReply": "Hallo {{name}},\n\nDanke{{company}}, dass Sie mich über mein Portfolio kontaktiert haben! Ich habe Ihre Nachricht zu \"{{subject}}\" erhalten und freue mich sehr, dass Sie sich die Zeit genommen haben.\n\nIch lese Ihre Nachricht sorgfältig und melde mich so schnell wie möglich, normalerweise innerhalb von 24 bis 48 Stunden.\n\nBeste Grüße,\nLoqman Makouri\n📧 loqmanmakouri66@gmail.com",
-  "emailLabel": "E-Mail",
-  "phoneLabel": "Telefon",
-  "locationLabel": "Standort",
-  "waitCooldown": "Warten Sie {{seconds}}s, bevor Sie erneut senden",
-  "messageSent": "Nachricht erfolgreich gesendet!",
-  "sendAgainIn": "Sie können in {{seconds}} Sekunden eine weitere Nachricht senden",
-  "skillsList": [
-    { "icon": "🌐", "title": "Frontend", "color": "v", "tags": ["React.js", "AngularJS", "TypeScript", "JavaScript", "HTML5", "CSS3"] },
-    { "icon": "⚙️", "title": "Backend", "color": "c", "tags": ["Laravel", "Symfony", "ASP.NET Core", "JEE", "PHP OOP", "Python"] },
-    { "icon": "🗄️", "title": "Datenbanken", "color": "f", "tags": ["MySQL", "PostgreSQL", "Oracle", "MongoDB", "NoSQL"] },
-    { "icon": "☁️", "title": "DevOps & Cloud", "color": "a", "tags": ["Docker", "AWS", "Git", "GitLab", "Linux", "CI/CD"] },
-    { "icon": "🤖", "title": "KI & Daten", "color": "g", "tags": ["Python KI", "Jupyter", "Anaconda", "Statistik", "Lineare Opt."] },
-    { "icon": "🔧", "title": "Systeme", "color": "v", "tags": ["C", "C++ OOP", "Java OOP", "TCP/UDP", "Sockets", "EVE-NG"] },
-    { "icon": "📋", "title": "Methoden", "color": "c", "tags": ["Scrum", "Jira", "UML", "Merise", "Agile"] },
-    { "icon": "📱", "title": "Mobile & API", "color": "f", "tags": ["Cordova", "REST API", "Web-to-Mobile", "Full Stack"] }
-  ],
-  "experienceList": [
-    { "icon": "🏥", "title": "Praktikum IT-Systeme", "org": "CHU Mohammed VI d'Oujda", "period": "Jul. 2025 — Sep. 2025", "type": "Praktikum", "desc": "Entwurf und Entwicklung einer intelligenten Arzt-Patienten-Plattform für eines der größten Universitätskrankenhäuser im Osten Marokkos, inklusive Datenmodell, REST-API und Weboberfläche.", "tags": [{ "l": "Laravel", "c": "c" }, { "l": "MySQL", "c": "c" }, { "l": "REST API", "c": "a" }, { "l": "Healthcare", "c": "g" }] },
-    { "icon": "🏛️", "title": "Praktikum digitale Entwicklung", "org": "Direction Régionale de la Santé — Oujda", "period": "Mär. 2024 — Apr. 2024", "type": "Praktikum", "desc": "Entwicklung und Bereitstellung eines vollständigen Urlaubsverwaltungssystems für die regionale Gesundheitsdirektion, von den Anforderungen bis zur Produktion.", "tags": [{ "l": "PHP OOP", "c": "v" }, { "l": "Oracle DB", "c": "f" }, { "l": "Bootstrap", "c": "v" }, { "l": "Gov Tech", "c": "g" }] }
-  ],
-  "projectList": [
-    { "num": "01", "cat": "KI", "name": "PathFinder — KI-Karriereguide", "desc": "KI-System, das Studierenden mit personalisierten Empfehlungen bei der Karrierewahl hilft.", "tags": [{ "l": "Python", "c": "g" }, { "l": "KI/ML", "c": "g" }, { "l": "Full Stack", "c": "v" }] },
-    { "num": "02", "cat": "Web-App", "name": "EHEICHATHUB", "desc": "Echtzeit-Kommunikationsplattform für den EHEI-Campus: Messaging, Benachrichtigungen und Zusammenarbeit.", "tags": [{ "l": "React.js", "c": "v" }, { "l": "Laravel", "c": "c" }, { "l": "WebSockets", "c": "f" }] },
-    { "num": "03", "cat": "Gesundheit", "name": "Arzt-Patienten-Plattform", "desc": "Intelligentes medizinisches Tracking-System am CHU Mohammed VI zur Digitalisierung von Patientenbetreuung.", "tags": [{ "l": "Laravel", "c": "c" }, { "l": "MySQL", "c": "c" }, { "l": "REST API", "c": "a" }] },
-    { "num": "04", "cat": "Gov Tech", "name": "Urlaubsverwaltung", "desc": "Full-Stack-HR-System für die regionale Gesundheitsdirektion von Oujda.", "tags": [{ "l": "PHP OOP", "c": "v" }, { "l": "Oracle", "c": "f" }, { "l": "Bootstrap", "c": "v" }] },
-    { "num": "05", "cat": "Mobile", "name": "Weather App — Cordova", "desc": "Plattformübergreifende Wetter-App, mit Apache Cordova von Web zu Mobile umgesetzt.", "tags": [{ "l": "Cordova", "c": "a" }, { "l": "JavaScript", "c": "a" }, { "l": "OpenWeather", "c": "c" }] },
-    { "num": "06", "cat": "Netzwerk", "name": "Netzwerksimulation", "desc": "Unternehmensnetzwerk in EVE-NG auf Linux simuliert: Routing, VLANs, Switching und Sicherheit.", "tags": [{ "l": "EVE-NG", "c": "g" }, { "l": "Linux", "c": "g" }, { "l": "Cisco IOS", "c": "c" }] },
-    { "num": "07", "cat": "Web-App", "name": "Buchungssystem", "desc": "Buchungsplattform mit intelligenter Zeitfensterverwaltung, Konflikterkennung und Kalendersync.", "tags": [{ "l": "Symfony", "c": "c" }, { "l": "MySQL", "c": "c" }, { "l": "AngularJS", "c": "f" }] }
-  ],
-  "educationList": [
-    { "icon": "🎓", "degree": "Computer Engineering", "school": "EHEI, Oujda", "period": "2024 — 2027", "note": "Letztes Studienjahr · Ingenieurzyklus" },
-    { "icon": "💻", "degree": "Spezialisierter Techniker — Web Full Stack", "school": "OFPPT OFSHORING, Oujda", "period": "2022 — 2024", "note": "Front-end & Back-end · Diplom" },
-    { "icon": "📚", "degree": "Baccalauréat — Physikalische Wissenschaften", "school": "Isly, Oujda", "period": "2021 — 2022", "note": "" }
-  ],
-  "languageList": [
-    { "flag": "🇲🇦", "name": "Arabisch", "level": "Muttersprache" },
-    { "flag": "🇫🇷", "name": "Französisch", "level": "Fließend" },
-    { "flag": "🇬🇧", "name": "Englisch", "level": "Fließend" },
-    { "flag": "🇩🇪", "name": "Deutsch", "level": "Mittelstufe" }
-  ]
+  "meta": {
+    "title": "Loqman Makouri — Ingenieurstudent für Künstliche Intelligenz",
+    "description": "Portfolio von Loqman Makouri, Ingenieurstudent mit Schwerpunkt KI, auf der Suche nach einem 4- bis 6-monatigen Abschlusspraktikum (PFE) ab Februar 2027."
+  },
+  "nav": {
+    "about": "Über mich",
+    "experience": "Erfahrung",
+    "projects": "Projekte",
+    "skills": "Kenntnisse",
+    "education": "Ausbildung",
+    "achievements": "Erfolge",
+    "community": "Community",
+    "contact": "Kontakt",
+    "language": "Sprache ändern",
+    "toggleTheme": "Helles / dunkles Design umschalten",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "skipToContent": "Zum Inhalt springen",
+    "home": "Zurück nach oben",
+    "primary": "Hauptnavigation"
+  },
+  "common": {
+    "present": "Heute",
+    "inProgress": "Laufend",
+    "close": "Schließen",
+    "backToTop": "Nach oben",
+    "email": "E-Mail",
+    "phone": "Telefon",
+    "location": "Standort",
+    "github": "GitHub",
+    "linkedin": "LinkedIn"
+  },
+  "hero": {
+    "status": "Offen für ein Abschlusspraktikum · ab {{date}}",
+    "greeting": "Hallo, ich bin",
+    "role": "Ingenieurstudent für Künstliche Intelligenz",
+    "headline": "Informatik-Ingenieurstudent im 5. Jahr mit Schwerpunkt Künstliche Intelligenz, auf der Suche nach einem 4- bis 6-monatigen Abschlusspraktikum (PFE) in KI oder Full-Stack-Entwicklung ab {{date}}.",
+    "ctaContact": "Kontakt aufnehmen",
+    "ctaProjects": "Projekte ansehen",
+    "location": "Marokko",
+    "photoAlt": "Porträt von Loqman Makouri",
+    "badge": "KI · Full-Stack · DevOps",
+    "scroll": "Scrollen"
+  },
+  "stats": {
+    "internships": "Praktika",
+    "projects": "Projekte",
+    "technologies": "Technologien",
+    "languages": "Sprachen"
+  },
+  "about": {
+    "eyebrow": "Über mich",
+    "title": "Intelligente, produktionsreife Software entwickeln",
+    "p1": "Ich studiere im 5. Jahr Informatik-Ingenieurwesen (Schwerpunkt Künstliche Intelligenz) an der EHEIM in Oujda. In drei Praktika habe ich Web- und Mobilanwendungen für den realen Einsatz entwickelt: eine Plattform zur Arzt-Patienten-Betreuung, eine Außendienst-App für Techniker der industriellen Instandhaltung und ein Urlaubsverwaltungssystem.",
+    "p2": "Ich verbinde Full-Stack-Entwicklung, Machine Learning und DevOps, um Projekte von der Idee bis zum Deployment umzusetzen — mit sauberer Architektur, Tests, CI/CD und Containern. Ich arbeite selbstständig und sorgfältig und schätze Teamarbeit.",
+    "traits": ["Selbstständig", "Sorgfältig", "Teamfähig"],
+    "pfe": {
+      "title": "Abschlusspraktikum (PFE)",
+      "duration": "Dauer",
+      "durationValue": "4 bis 6 Monate",
+      "start": "Beginn",
+      "field": "Bereiche",
+      "fieldValue": "Künstliche Intelligenz · Full-Stack-Entwicklung",
+      "school": "Hochschule",
+      "schoolValue": "EHEIM Oujda — Staatlich anerkannter Ingenieurabschluss",
+      "cta": "Praktikum besprechen"
+    }
+  },
+  "experience": {
+    "eyebrow": "Beruflicher Werdegang",
+    "title": "Praktikumserfahrung",
+    "subtitle": "Drei Praktika mit Web- und Mobilanwendungen für Industrie und Gesundheitswesen.",
+    "items": {
+      "atis": {
+        "role": "Praktikant Mobile-Entwicklung",
+        "company": "ATIS – Advanced Trade and Industries",
+        "location": "Casablanca",
+        "team": "Engineering-Team",
+        "duration": "6 Wochen",
+        "points": [
+          "Eigenständige Entwicklung einer Android-App, mit der Techniker der industriellen Instandhaltung ihre Einsätze vor Ort dokumentieren (React Native, TypeScript).",
+          "Umsetzung der Foto-, Video- und Audioaufnahme mit Upload zum Server (Camera, Audio, FormData) sowie lokaler Speicherung (AsyncStorage).",
+          "Anbindung der App an den Server des Teams über eine REST-API (Express.js, MySQL) und gemeinsame Funktionstests mit dem Team."
+        ]
+      },
+      "chu": {
+        "role": "Ingenieur-Praktikant",
+        "company": "Universitätsklinikum Mohammed VI (CHU)",
+        "location": "Oujda",
+        "team": "IT-Abteilung",
+        "duration": "2 Monate",
+        "points": [
+          "Entwicklung und Deployment einer Webplattform zur Arzt-Patienten-Betreuung (Laravel 10, React 18, MySQL 8, JWT, REST-API).",
+          "Entwurf einer Model-View-Controller-Architektur (MVC) mit Echtzeit-Synchronisation und Berechtigungsverwaltung.",
+          "Automatisierung der Workflows für Patientenakten sowie Einführung von Unit-Tests und Continuous Integration mit GitHub Actions."
+        ]
+      },
+      "drs": {
+        "role": "Praktikant Full-Stack-Entwicklung",
+        "company": "Regionale Gesundheitsdirektion Oriental",
+        "location": "Oujda",
+        "team": "IT-Abteilung",
+        "duration": "6 Wochen",
+        "points": [
+          "Konzeption und Entwicklung eines Urlaubsverwaltungssystems (Backend Laravel 10, Frontend Angular 15) mit sicherer Authentifizierung, PDF-Export und automatischen E-Mail-Benachrichtigungen.",
+          "Optimierung von SQL-Abfragen und Einführung eines Redis-Caches zur Verkürzung der Antwortzeiten."
+        ]
+      }
+    }
+  },
+  "projects": {
+    "eyebrow": "Ausgewählte Arbeiten",
+    "title": "Projekte",
+    "subtitle": "Studien- und Praktikumsprojekte aus KI, Full-Stack- und Mobile-Entwicklung. Für Details auf eine Karte klicken.",
+    "filterLabel": "Projekte nach Kategorie filtern",
+    "filters": {
+      "all": "Alle",
+      "ai": "KI / ML",
+      "fullstack": "Full-Stack",
+      "mobile": "Mobile",
+      "internship": "Praktika"
+    },
+    "types": {
+      "academic": "Studienprojekt",
+      "internship": "Praktikumsprojekt"
+    },
+    "viewDetails": "Details ansehen",
+    "highlights": "Wichtigste Beiträge",
+    "stack": "Tech-Stack",
+    "context": "Kontext",
+    "moreOnGithub": "Mehr auf GitHub",
+    "empty": "Noch kein Projekt in dieser Kategorie.",
+    "items": {
+      "committed": {
+        "name": "Committed",
+        "tagline": "KI-gestützte kollaborative Code-Review-Plattform",
+        "context": "Jahresabschlussprojekt",
+        "summary": "Eine Webplattform, die Code-Reviews mit KI automatisiert: Fehlererkennung, Optimierungsvorschläge und Echtzeit-Reporting.",
+        "points": [
+          "Entwurf einer Microservice-Architektur (Spring Boot, Symfony, Flask) mit kollaborativem React-18-Frontend.",
+          "Umsetzung eines KI/ML-Systems zur Fehlererkennung in Python sowie Echtzeit-Synchronisation mit Redis und WebSockets.",
+          "Aufbau einer CI/CD-Pipeline (Docker, Docker Compose, Nginx) mit Container-Orchestrierung."
+        ]
+      },
+      "pathfinder": {
+        "name": "PathFinder",
+        "tagline": "Intelligentes Studienberatungssystem auf Basis von Machine Learning",
+        "context": "Machine-Learning-Projekt",
+        "summary": "Empfiehlt Studierenden Studiengänge und Berufe mithilfe eines auf realen Daten trainierten Modells.",
+        "points": [
+          "Training eines Machine-Learning-Modells (Scikit-learn, Pandas) auf realen Daten zur Empfehlung von Studiengängen und Berufen.",
+          "Entwicklung einer REST-API (FastAPI, Flask), die das Modell einer responsiven React-18-Oberfläche bereitstellt, containerisiert mit Docker."
+        ]
+      },
+      "eheichathub": {
+        "name": "EHEICHATHUB",
+        "tagline": "Soziales Netzwerk und Kommunikationsplattform für die Hochschule",
+        "context": "Syntheseprojekt",
+        "summary": "Eine Kommunikationsplattform für Studierende und Lehrende: Messaging, Austausch von Materialien und Gruppen.",
+        "points": [
+          "Entwurf eines objektorientierten PHP-8-Backends nach dem MVC-Muster mit einem JavaScript-ES6-Frontend (AJAX).",
+          "Entwicklung eines Echtzeit-Messengers (WebSockets) mit automatischen Benachrichtigungen."
+        ]
+      },
+      "fieldapp": {
+        "name": "Außendienst-Wartungs-App",
+        "tagline": "Android-App zur Dokumentation industrieller Wartungseinsätze",
+        "context": "Praktikum bei ATIS",
+        "summary": "Eine mobile App, mit der Techniker ihre Einsätze vor Ort mit Fotos, Videos und Audio erfassen und an den Server des Unternehmens senden.",
+        "points": [
+          "Eigenständige Entwicklung der Android-App mit React Native und TypeScript.",
+          "Foto-, Video- und Audioaufnahme mit Upload zum Server sowie lokale Speicherung mit AsyncStorage.",
+          "Anbindung an die Express.js-/MySQL-REST-API des Teams und Tests mit dem Engineering-Team."
+        ]
+      },
+      "medtrack": {
+        "name": "Plattform zur Arzt-Patienten-Betreuung",
+        "tagline": "Webplattform zur medizinischen Nachsorge für ein Universitätsklinikum",
+        "context": "Praktikum am CHU Mohammed VI",
+        "summary": "Eine Webplattform, die die Betreuung zwischen Ärzten und Patienten digitalisiert, bereitgestellt für die IT-Abteilung des Klinikums.",
+        "points": [
+          "Entwicklung und Deployment der Plattform mit Laravel 10, React 18, MySQL 8 und JWT-Authentifizierung.",
+          "Entwurf einer MVC-Architektur mit Echtzeit-Synchronisation und Berechtigungsverwaltung.",
+          "Automatisierung der Workflows für Patientenakten, Unit-Tests und CI mit GitHub Actions."
+        ]
+      },
+      "leave": {
+        "name": "Urlaubsverwaltungssystem",
+        "tagline": "HR-System für Urlaubsanträge einer regionalen Gesundheitsdirektion",
+        "context": "Praktikum bei der Regionalen Gesundheitsdirektion",
+        "summary": "Eine Full-Stack-Anwendung, die Urlaubsanträge der Mitarbeitenden vom Antrag bis zur Genehmigung abwickelt.",
+        "points": [
+          "Entwicklung des Laravel-10-Backends und des Angular-15-Frontends mit sicherer Authentifizierung.",
+          "PDF-Export und automatische E-Mail-Benachrichtigungen.",
+          "Optimierung von SQL-Abfragen und Einführung eines Redis-Caches für kürzere Antwortzeiten."
+        ]
+      }
+    }
+  },
+  "skills": {
+    "eyebrow": "Werkzeugkasten",
+    "title": "Technische Kenntnisse",
+    "subtitle": "Die Technologien, mit denen ich intelligente Anwendungen entwerfe, entwickle und ausliefere.",
+    "groups": {
+      "ai": "KI & Machine Learning",
+      "frontend": "Front-end & Mobile",
+      "backend": "Back-end",
+      "data": "Datenbanken & Caching",
+      "devops": "DevOps & Cloud",
+      "automation": "Automatisierung & Scripting",
+      "security": "Netzwerke & Sicherheit",
+      "systems": "Systeme & Programmierung",
+      "tools": "Tools & Methoden",
+      "architecture": "Architektur & Best Practices"
+    },
+    "terms": {
+      "cnn": "CNN",
+      "pca": "PCA",
+      "advancedMl": "Fortgeschrittenes Machine Learning",
+      "deepLearning": "Deep Learning",
+      "computerVision": "Computer Vision",
+      "nlp": "NLP",
+      "llms": "LLMs",
+      "workflowAutomation": "Workflow-Automatisierung",
+      "encryption": "Verschlüsselung",
+      "parallelProgramming": "Parallele Programmierung",
+      "iot": "Internet der Dinge (IoT)",
+      "solid": "SOLID-Prinzipien",
+      "mvc": "MVC-Architektur",
+      "microservices": "Microservices",
+      "oop": "OOP",
+      "designPatterns": "Entwurfsmuster",
+      "unitTesting": "Unit-Tests"
+    }
+  },
+  "education": {
+    "eyebrow": "Akademischer Werdegang",
+    "title": "Ausbildung & Sprachen",
+    "degrees": "Abschlüsse",
+    "current": "Laufend",
+    "items": {
+      "eheim": {
+        "degree": "Staatlich anerkannter Ingenieurabschluss in Informatik — Schwerpunkt Künstliche Intelligenz",
+        "school": "École des Hautes Études d'Ingénierie (EHEIM)",
+        "location": "Oujda"
+      },
+      "ofppt": {
+        "degree": "Staatlich geprüfter Techniker — Full-Stack-Webentwicklung",
+        "school": "OFPPT – Ausbildungszentrum für Neue Technologien & Offshoring",
+        "location": "Oujda"
+      },
+      "isly": {
+        "degree": "Naturwissenschaftliches Abitur — Physik & Chemie",
+        "school": "Lycée Isly",
+        "location": "Oujda"
+      }
+    }
+  },
+  "languages": {
+    "title": "Sprachen",
+    "names": {
+      "ar": "Arabisch",
+      "fr": "Französisch",
+      "en": "Englisch",
+      "de": "Deutsch"
+    },
+    "levels": {
+      "native": "Muttersprache",
+      "fluent": "Fließend",
+      "advanced": "Fortgeschritten"
+    }
+  },
+  "achievements": {
+    "eyebrow": "Über das Studium hinaus",
+    "title": "Zertifikate & Erfolge",
+    "certifications": "Zertifikate",
+    "hackathon": "Hackathon",
+    "interests": "Interessen",
+    "miathon": {
+      "title": "MIATHON'01 — 1. KI-Hackathon",
+      "org": "Universität Mohammed I., Oujda",
+      "desc": "Teilnahme am ersten Hackathon der Universität zum Thema Künstliche Intelligenz."
+    },
+    "watch": {
+      "title": "Technologie-Monitoring",
+      "desc": "Aktives Verfolgen von Trends in KI, Cloud Computing und DevOps."
+    },
+    "oss": {
+      "title": "Open Source",
+      "desc": "Beiträge zu Open-Source-Projekten auf GitHub."
+    }
+  },
+  "community": {
+    "eyebrow": "Besucherbereich",
+    "title": "Community-Wand",
+    "subtitle": "Danke für deinen Besuch! Hinterlasse ein Like oder eine kurze Nachricht — ich lese jede einzelne.",
+    "likeTitle": "Hat dir dieses Portfolio gefallen?",
+    "likeSubtitle": "Ein Like ist nur einen Klick entfernt und bedeutet mir viel.",
+    "likes": "Likes",
+    "like": "Dieses Portfolio liken",
+    "unlike": "Like entfernen",
+    "leaveMessage": "Nachricht hinterlassen",
+    "name": "Dein Name",
+    "message": "Deine Nachricht…",
+    "pickEmoji": "Reaktion auswählen",
+    "post": "Nachricht posten",
+    "posting": "Wird gepostet…",
+    "posted": "Gepostet, danke!",
+    "error": "Deine Nachricht konnte nicht gepostet werden. Bitte versuche es später erneut.",
+    "messages": "Nachrichten",
+    "empty": "Hinterlasse als Erste:r eine Nachricht!"
+  },
+  "contact": {
+    "eyebrow": "Zusammenarbeit",
+    "title": "Lass uns sprechen",
+    "subtitle": "Ein Praktikumsangebot, ein Projekt oder eine Frage? Schreib mir — ich antworte meist innerhalb eines Tages.",
+    "info": "Kontaktdaten",
+    "socials": "Online finden",
+    "required": "Pflichtfeld",
+    "fullName": "Vollständiger Name",
+    "fullNamePlaceholder": "Erika Mustermann",
+    "company": "Unternehmen",
+    "companyPlaceholder": "Name des Unternehmens",
+    "email": "E-Mail-Adresse",
+    "emailPlaceholder": "du@unternehmen.de",
+    "subject": "Betreff",
+    "selectTopic": "Thema auswählen…",
+    "topics": {
+      "internship": "Angebot für ein Abschlusspraktikum",
+      "job": "Stellenangebot",
+      "collaboration": "Projektzusammenarbeit",
+      "freelance": "Freelance-Auftrag",
+      "general": "Allgemeine Anfrage"
+    },
+    "message": "Nachricht",
+    "messagePlaceholder": "Erzähl mir von deinem Angebot, Projekt oder deiner Frage…",
+    "send": "Nachricht senden",
+    "sending": "Wird gesendet…",
+    "cooldown": "Bitte {{seconds}} s warten",
+    "sentTitle": "Nachricht erfolgreich gesendet!",
+    "sendAgainIn": "Du kannst in {{seconds}} Sekunden eine weitere Nachricht senden.",
+    "note": "Direkt nach dem Senden erhältst du eine persönliche Bestätigung.",
+    "successTitle": "Nachricht erhalten!",
+    "successText": "Hier ist deine Bestätigung — ich antworte innerhalb von 24–48 Stunden:",
+    "sendAnother": "Weitere Nachricht senden",
+    "error": "Etwas ist schiefgelaufen. Schreib mir bitte direkt an",
+    "fromCompany": " von {{company}}",
+    "autoReply": "Hallo {{name}},\n\nvielen Dank{{company}}, dass du dich über mein Portfolio gemeldet hast! Ich habe deine Nachricht zum Thema „{{subject}}“ erhalten und freue mich sehr darüber.\n\nIch lese sie sorgfältig und melde mich so schnell wie möglich, in der Regel innerhalb von 24 bis 48 Stunden.\n\nViele Grüße\nLoqman Makouri\n{{email}}"
+  },
+  "footer": {
+    "tagline": "Ingenieurstudent für KI · Full-Stack-Entwickler",
+    "rights": "Alle Rechte vorbehalten.",
+    "built": "Erstellt mit React, Tailwind CSS & Firebase"
+  }
 }
