@@ -94,6 +94,10 @@ export const PROJECTS = [
 
 export const PROJECT_FILTERS = ["all", "ai", "fullstack", "mobile", "internship"];
 
+/* Total projects built over 5 years (school, personal, internships, hackathons).
+   Shown as "30+" in the hero and as "+N other projects" under the cards. */
+export const TOTAL_PROJECTS = 30;
+
 /*
  * Skill groups. Items starting with "@" are generic terms translated via
  * skills.terms.<key>; everything else is a technology name shown as-is.

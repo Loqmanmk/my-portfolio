@@ -54,7 +54,11 @@
     "title": "Intelligente, produktionsreife Software entwickeln",
     "p1": "Ich studiere im 5. Jahr Informatik-Ingenieurwesen (Schwerpunkt Künstliche Intelligenz) an der EHEIM in Oujda. In drei Praktika habe ich Web- und Mobilanwendungen für den realen Einsatz entwickelt: eine Plattform zur Arzt-Patienten-Betreuung, eine Außendienst-App für Techniker der industriellen Instandhaltung und ein Urlaubsverwaltungssystem.",
     "p2": "Ich verbinde Full-Stack-Entwicklung, Machine Learning und DevOps, um Projekte von der Idee bis zum Deployment umzusetzen — mit sauberer Architektur, Tests, CI/CD und Containern. Ich arbeite selbstständig und sorgfältig und schätze Teamarbeit.",
-    "traits": ["Selbstständig", "Sorgfältig", "Teamfähig"],
+    "traits": [
+      "Selbstständig",
+      "Sorgfältig",
+      "Teamfähig"
+    ],
     "pfe": {
       "title": "Abschlusspraktikum (PFE)",
       "duration": "Dauer",
@@ -131,6 +135,9 @@
     "context": "Kontext",
     "moreOnGithub": "Mehr auf GitHub",
     "empty": "Noch kein Projekt in dieser Kategorie.",
+    "moreTitle": "{{number}} weitere Projekte",
+    "moreText": "Studien-, Privat- und Hackathon-Projekte aus 5 Jahren Entwicklung. Ich stelle dir jedes davon gerne vor.",
+    "moreCta": "Frag mich danach",
     "items": {
       "committed": {
         "name": "Committed",

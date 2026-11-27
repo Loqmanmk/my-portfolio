@@ -54,7 +54,11 @@
     "title": "Building intelligent, production-ready software",
     "p1": "I'm a 5th-year engineering student in Computer Engineering (Artificial Intelligence track) at EHEIM Oujda. Through three internships I have built web and mobile applications used in real environments: a doctor–patient follow-up platform, a field app for industrial maintenance technicians and a leave-management system.",
     "p2": "I combine full-stack development, machine learning and DevOps to take a project from idea to deployment — clean architecture, tests, CI/CD and containers included. I'm autonomous, rigorous and I enjoy working as part of a team.",
-    "traits": ["Autonomous", "Rigorous", "Team player"],
+    "traits": [
+      "Autonomous",
+      "Rigorous",
+      "Team player"
+    ],
     "pfe": {
       "title": "End-of-studies internship (PFE)",
       "duration": "Duration",
@@ -131,6 +135,9 @@
     "context": "Context",
     "moreOnGithub": "More on GitHub",
     "empty": "No project in this category yet.",
+    "moreTitle": "{{number}} other projects",
+    "moreText": "School, personal and hackathon projects built over 5 years of development. Happy to walk you through any of them.",
+    "moreCta": "Ask me about them",
     "items": {
       "committed": {
         "name": "Committed",

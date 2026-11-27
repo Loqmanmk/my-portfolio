@@ -2,9 +2,9 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { createPortal } from "react-dom";
 import { useTranslation } from "react-i18next";
 import { ArrowUpRight, Boxes, BrainCircuit, Building2, CalendarDays, CodeXml, GraduationCap, Smartphone, X } from "lucide-react";
-import { EXPERIENCES, INFO, PROJECT_FILTERS, PROJECTS } from "../data";
+import { EXPERIENCES, INFO, PROJECT_FILTERS, PROJECTS, TOTAL_PROJECTS } from "../data";
 import { formatRange, tList } from "../utils/format";
-import { GithubIcon, Section, SectionHeader } from "./ui";
+import { GithubIcon, Reveal, Section, SectionHeader } from "./ui";
 
 const MAX_TAGS = 4;
 
@@ -216,6 +216,27 @@ export default function Projects() {
             <ProjectCard key={p.id} project={p} index={i} onOpen={setSelected} />
           ))}
         </ul>
+      )}
+
+      {TOTAL_PROJECTS > PROJECTS.length && (
+        <Reveal className="card mt-8 flex flex-col items-center gap-5 p-6 text-center sm:flex-row sm:justify-between sm:p-7 sm:text-start">
+          <div className="flex flex-col items-center gap-4 sm:flex-row">
+            <span
+              className="font-display flex h-14 min-w-14 shrink-0 items-center justify-center rounded-2xl px-3 text-xl font-extrabold tabular-nums"
+              style={{ background: "var(--accent-soft)", color: "var(--accent)" }}
+            >
+              +{TOTAL_PROJECTS - PROJECTS.length}
+            </span>
+            <div>
+              <h3 className="text-lg font-bold">{t("projects.moreTitle", { number: TOTAL_PROJECTS - PROJECTS.length })}</h3>
+              <p className="text-muted mt-1 text-sm">{t("projects.moreText")}</p>
+            </div>
+          </div>
+          <a href="#contact" className="btn btn-secondary group shrink-0">
+            {t("projects.moreCta")}
+            <ArrowUpRight size={16} aria-hidden="true" className="transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 rtl:-scale-x-100" />
+          </a>
+        </Reveal>
       )}
 
       {selected && <ProjectModal project={selected} onClose={close} />}

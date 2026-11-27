@@ -54,7 +54,11 @@
     "title": "Creando software inteligente y listo para producción",
     "p1": "Soy estudiante de 5.º año de Ingeniería Informática (especialidad Inteligencia Artificial) en EHEIM Oujda. En tres prácticas he desarrollado aplicaciones web y móviles usadas en entornos reales: una plataforma de seguimiento médico-paciente, una app de campo para técnicos de mantenimiento industrial y un sistema de gestión de vacaciones.",
     "p2": "Combino desarrollo Full-Stack, Machine Learning y DevOps para llevar un proyecto de la idea al despliegue, con arquitectura limpia, pruebas, CI/CD y contenedores. Soy autónomo y riguroso, y disfruto trabajando en equipo.",
-    "traits": ["Autónomo", "Riguroso", "Trabajo en equipo"],
+    "traits": [
+      "Autónomo",
+      "Riguroso",
+      "Trabajo en equipo"
+    ],
     "pfe": {
       "title": "Prácticas de fin de estudios (PFE)",
       "duration": "Duración",
@@ -131,6 +135,9 @@
     "context": "Contexto",
     "moreOnGithub": "Más en GitHub",
     "empty": "Todavía no hay proyectos en esta categoría.",
+    "moreTitle": "{{number}} proyectos más",
+    "moreText": "Proyectos académicos, personales y de hackathon desarrollados durante 5 años. Estaré encantado de presentarte cualquiera de ellos.",
+    "moreCta": "Pregúntame por ellos",
     "items": {
       "committed": {
         "name": "Committed",

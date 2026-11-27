@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { ArrowRight, Languages, Mail, MapPin } from "lucide-react";
-import { EXPERIENCES, INFO, PROJECTS, SKILL_GROUPS, SPOKEN_LANGUAGES } from "../data";
+import { EXPERIENCES, INFO, SKILL_GROUPS, SPOKEN_LANGUAGES, TOTAL_PROJECTS } from "../data";
 import { useCountUp, useReveal } from "../hooks";
 import { formatMonthYear } from "../utils/format";
 import { GithubIcon, LinkedinIcon } from "./ui";
@@ -10,7 +10,7 @@ const techCount = new Set(SKILL_GROUPS.flatMap((g) => g.items)).size;
 
 const STATS = [
   { key: "internships", value: EXPERIENCES.length },
-  { key: "projects", value: PROJECTS.length },
+  { key: "projects", value: TOTAL_PROJECTS, suffix: "+" },
   { key: "technologies", value: Math.floor(techCount / 10) * 10, suffix: "+" },
   { key: "languages", value: SPOKEN_LANGUAGES.length },
 ];

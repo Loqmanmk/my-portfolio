@@ -54,7 +54,11 @@
     "title": "Concevoir des logiciels intelligents et prêts pour la production",
     "p1": "Je suis élève-ingénieur en 5ᵉ année de Génie Informatique (option Intelligence Artificielle) à l'EHEIM Oujda. Au fil de trois stages, j'ai développé des applications web et mobiles utilisées en conditions réelles : une plateforme de suivi médecin-patient, une application terrain pour des techniciens de maintenance industrielle et un système de gestion des congés.",
     "p2": "J'associe développement Full-Stack, Machine Learning et DevOps pour mener un projet de l'idée au déploiement — architecture propre, tests, CI/CD et conteneurs compris. Autonome et rigoureux, j'aime travailler en équipe.",
-    "traits": ["Autonome", "Rigoureux", "Esprit d'équipe"],
+    "traits": [
+      "Autonome",
+      "Rigoureux",
+      "Esprit d'équipe"
+    ],
     "pfe": {
       "title": "Stage de fin d'études (PFE)",
       "duration": "Durée",
@@ -131,6 +135,9 @@
     "context": "Contexte",
     "moreOnGithub": "Plus sur GitHub",
     "empty": "Aucun projet dans cette catégorie pour le moment.",
+    "moreTitle": "{{number}} autres projets",
+    "moreText": "Projets académiques, personnels et de hackathon réalisés en 5 ans de développement. Je vous les présente volontiers.",
+    "moreCta": "Me poser des questions",
     "items": {
       "committed": {
         "name": "Committed",
